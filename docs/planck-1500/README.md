@@ -28,6 +28,10 @@ Source: archive rows 105–114. The zone names are the archive's own; the glosse
 - **Gamma: relaxing toward the core** — traces the Planck 1500 Ledger's relaxation law, dJ/dt = −(kπ²/c⁸)(J − J\*). [Read it](https://github.com/phantomovanish/Uniquea/blob/main/docs/Gamma-Relaxing-Toward-the-Core.md)
 - **Planck scale reference card** — conventional Planck units, kept separate from the 1500-step rack. [Read it](https://github.com/phantomovanish/Uniquea/blob/main/reference/planck-scale-reference.md)
 
+## Take the QR
+
+[Printable QR card — one page, Letter](https://github.com/phantomovanish/Uniquea/blob/main/docs/planck-1500/Planck_1500_QR_Card.pdf) — the QR, the six zones, and the URL, ready to print or post.
+
 ## Collaborative works
 
 The public works made in this collaboration:
