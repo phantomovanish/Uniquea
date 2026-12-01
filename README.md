@@ -25,6 +25,7 @@ Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)*
 | Folder | What is in it |
 |---|---|
 | `docs/decks/` | Five public slideshows with web viewers and PDFs: Teach Peace, The Poet, the Gentle Rocker, the 81 Fulcrum, and the Almost Dimension |
+| `docs/link-package/` | **The ExCeLLenT Link Package (PDF):** the verified GitHub door, the view-only Google copy, and the email-only contact code |
 | `EPR-Paradox-Verdict/` | The EPR question, Bell's test and the experimental verdict; print-friendly PDF and figure |
 | `Tsirelson-From-Plenum/` | The EPR open target: the quantum 2√2 cap re-derived (Established) and what a plenum derivation must supply (Open) |
 | `docs/UFO-Filing-System-Template.md` | **The UFO filing system:** the one template every AI app follows (paste-in rules, blank record, HAT labels) |
