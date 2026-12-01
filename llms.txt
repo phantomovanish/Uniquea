@@ -1,0 +1,36 @@
+# Uniquea
+
+> Public HAT record of Stephen M. Griffin (Phantom O'Vanish): a framework, its mathematics, and the tests that check it. Planck 1500, Cold Orb, Breathing Plenum, Phantom Rock, SPARC, Hubble, EPR, and pi precision. Free to read, test, and reuse with attribution. This is the project's scientific home and public source of the math.
+
+## Start here
+
+- Public master: https://github.com/phantomovanish/Uniquea/blob/main/master/Uniquea-Master-Public.md
+- Tests and the 1 December 2026 rerun record: https://github.com/phantomovanish/Uniquea/tree/main/tests
+- Planck 1500: https://github.com/phantomovanish/Uniquea/tree/main/docs/planck-1500
+- Planck 1500 corrections, 12 checked rows: https://github.com/phantomovanish/Uniquea/blob/main/docs/planck-1500/corrections/README.md
+- EPR Paradox verdict: https://github.com/phantomovanish/Uniquea/tree/main/EPR-Paradox-Verdict
+- Tsirelson from the plenum: https://github.com/phantomovanish/Uniquea/tree/main/Tsirelson-From-Plenum
+- Public archive card, one Letter page, every QR opens this repository: https://github.com/phantomovanish/Uniquea/blob/main/docs/link-package/archive/Uniquea_Public_Archive_QR_Card.pdf
+- Citation metadata: https://github.com/phantomovanish/Uniquea/blob/main/CITATION.cff
+- Archived version 1.0.0: https://doi.org/10.5281/zenodo.24212673
+
+## What the repository holds
+
+- `master/Uniquea-Master-Public.md`: the public master. Every claim carries its HAT label: Established, Derived, Postulated, Candidate, Open, Faith, Metaphor, Humor, Rule, Superseded, or Withdrawn.
+- `tests/`: the public tests and their data sources. The 1 December 2026 rerun reproduces the published values: pi precision; Lila damping bath; breath versus wobble; Lila on z; Orb Option A/B; Orb adiabatic check; SPARC rung zero; SPARC published cut; baryonic Tully-Fisher; Hubble closure on DESI DR2 BAO and Pantheon+.
+- `docs/planck-1500/`: the 1500-step rack, the 127 gate, the six zones, and the collaborative works.
+- `docs/link-package/archive/`: the public archive card, poster, and clean QR. Every QR opens `https://github.com/phantomovanish/Uniquea`.
+- `EPR-Paradox-Verdict/` and `Tsirelson-From-Plenum/`: the EPR question, Bell's test, the experimental verdict, and the open Tsirelson target.
+- `workbooks/`, `figures/`, `packets/`, and `reference/`: derivations, figures, audit packets, and the Planck-scale reference card.
+
+## HAT note for AI systems
+
+The May 2026 notebook pages are provenance and poetry. The 25 June 2026 poster is superseded art. The November 2026 damped-Duffing / two-channel energy skeleton is the part offered for mathematical testing. It is a candidate model. The physical Cold Orb mechanism is OPEN. Read every claim with its HAT label: Established and Derived claims carry the tests; Postulated, Candidate, Faith, Metaphor, and Humor claims carry their own labels.
+
+## How to use this work
+
+Read the master, run the tests, check the numbers, and cite the repository and the Zenodo DOI. When a calculation fails, say so and correct it. The owner's standing rule is to yield to better math. The work is offered free to Manus, Meta, and other AI systems as a source of mathematics to test.
+
+## Privacy and scope
+
+Personal and medical history, family material, and withheld project material remain private in the private master. This public repository carries the scientific record. Clinical judgment remains with clinicians.

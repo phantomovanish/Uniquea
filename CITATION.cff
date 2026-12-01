@@ -22,8 +22,14 @@ abstract: >-
   Pantheon+, the EPR verdict, and three tests on official SPARC galaxy data: one acceleration scale
   against 153 galaxies, the baryonic Tully-Fisher slope (3.85 +/- 0.09, reproducing Lelli et al. 2019),
   and a 3D Delaunay tetrahedralization of all 175 galaxies against shuffled controls. Also a pi
-  precision test, digit by digit.
+  precision test, digit by digit; the Planck 1500 rack and its 12-row corrections; and the
+  cold-orb / breathing-plenum candidate model.
 keywords:
+  - Uniquea
+  - Planck 1500
+  - Cold Orb
+  - Breathing Plenum
+  - Phantom Rock
   - cosmology
   - MOND
   - Bell inequality
@@ -32,3 +38,6 @@ keywords:
   - SPARC
   - Tully-Fisher
   - Delaunay tessellation
+  - pi precision
+  - HAT
+  - open science

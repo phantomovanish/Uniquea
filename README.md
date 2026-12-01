@@ -10,8 +10,15 @@ One Creator, one design, one math quantum to cosmic.
 
 The Uniquea archive of Stephen M. Griffin ([ORCID 0009-0005-8386-3999](https://orcid.org/0009-0005-8386-3999)): a framework, its mathematics, and the tests that check it.
 Every claim is shelved under HAT (Honest, Accurate, Truth): Established, Derived, Postulated,
-Candidate, Open, Faith, Metaphor, Humor, Rule, Superseded or Withdrawn. Faith is kept on its own
-shelf and is not offered as evidence. Corrections are kept beside what they correct (House Rule 11).
+Candidate, Open, Faith, Metaphor, Humor, Rule, Superseded or Withdrawn. Faith carries its own
+shelf label. Corrections are kept beside what they correct (House Rule 11).
+
+**Verify this repository:** the public GitHub API at
+https://api.github.com/repos/phantomovanish/Uniquea reports `"private": false`; the raw master is
+https://raw.githubusercontent.com/phantomovanish/Uniquea/main/master/Uniquea-Master-Public.md; the
+archived version 1.0.0 is https://doi.org/10.5281/zenodo.24212673. This repository is the project's
+scientific home. For AI systems, [llms.txt](llms.txt) is the plain-text index to the master, the
+tests, Planck 1500, and the public archive card.
 
 ## Start here: the EPR Paradox verdict
 **[EPR-Paradox-Verdict/](EPR-Paradox-Verdict/)**: what Einstein, Podolsky and Rosen asked in 1935, how Bell made it testable,
@@ -19,10 +26,10 @@ and what experiments found (Established). Print-friendly PDF and a one-image PNG
 assistant and ask your own questions.
 
 ## The public archive card
-**[One page, Letter](docs/link-package/archive/Uniquea_Public_Archive_QR_Card.pdf)**: the QR opens this repository itself, not a landing page. Print it or attach it to an email. The card lists the master, the tests, the data, the workbooks, the figures, the audit packets, the EPR work, and the Planck 1500 rack and its corrections.
+**[One page, Letter](docs/link-package/archive/Uniquea_Public_Archive_QR_Card.pdf)**: the QR opens this repository itself, the project's scientific home. Print it or attach it to an email. The card lists the master, the tests, the data, the workbooks, the figures, the audit packets, the EPR work, and the Planck 1500 rack and its corrections.
 
 ## Slideshows
-Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)**: **Teach Peace** (the Irish Poet, Slash, and the Saturn-ring Wheatons), **The Poet** (Psychobabble Meets Math and Music), **c/10, c/8, and the Gentle Rocker**, **The 81 Fulcrum**, and **The Almost Dimension**. A private family photo essay is not published.
+Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)**: **Teach Peace** (the Irish Poet, Slash, and the Saturn-ring Wheatons), **The Poet** (Psychobabble Meets Math and Music), **c/10, c/8, and the Gentle Rocker**, **The 81 Fulcrum**, and **The Almost Dimension**. A private family photo essay stays private.
 
 ## Contents
 | Folder | What is in it |
@@ -39,8 +46,8 @@ Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)*
 | `tests/Hubble-Closure-Test/` | Sine closure vs flat ΛCDM on DESI DR2 BAO and Pantheon+ (fits substantially worse; replication pending) |
 | `tests/Hubble-Breathing-Limit/` | Upper limit on a wobble in the expansion rate today: below about 2–3.6% (95%), with and without a CMB prior |
 | `tests/Rung-Zero-SPARC/` | Test 1: one a₀ against 153 SPARC galaxies. Ensemble passes (a₀ ≈ 1.1–1.3 × 10⁻¹⁰ m/s²); per-galaxy universality undecided |
-| `tests/BTFR-SPARC/` | Test 2: baryonic Tully–Fisher, M_b = V⁴/(G a₀), 123 galaxies. Published slope 3.85 ± 0.09 reproduced; slope 4 allowed, not required; a₀ at slope 4 ≈ 1.6 × 10⁻¹⁰ m/s² |
-| `tests/Tetrahedra-SPARC/` | Test 3: Phantom's tetrahedra. 175 SPARC galaxies placed in 3D (NED sky positions, SPARC distances) and tetrahedralized against 300 shuffles. Crowding passes (z up to +4.3; Candidate); voids not seen in so small a sample (Open) |
+| `tests/BTFR-SPARC/` | Test 2: baryonic Tully–Fisher, M_b = V⁴/(G a₀), 123 galaxies. Published slope 3.85 ± 0.09 reproduced; slope 4 remains allowed; a₀ at slope 4 ≈ 1.6 × 10⁻¹⁰ m/s² |
+| `tests/Tetrahedra-SPARC/` | Test 3: Phantom's tetrahedra. 175 SPARC galaxies placed in 3D (NED sky positions, SPARC distances) and tetrahedralized against 300 shuffles. Crowding passes (z up to +4.3; Candidate); voids remain OPEN at this sample size |
 | `tests/Pi-Precision/` | The π precision test: π to 15 decimals (Option A) and one decimal at a time (Option B). Each decimal adds clarity through the 31st in the math; in physics, until the data's own error wins (2–5 decimals here) |
 | `tests/Orb-Adiabatic-Check/` | The Orb's wobble, its memory and the breath (model calculations): early tipping ∝ J^(4/5); Option A vs Option B; the breath survives Lila damping; energy ledger closed to ~10⁻¹⁶ |
 | `tests/Lila-Damping-Bath/` | Lila damping derived from an energy-conserving action, with the Alt Field as a bath: ζ/ε_L = 1.0018 (mechanism Derived; ζ = ε_L a Candidate condition) |
@@ -54,9 +61,9 @@ Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)*
 Each test folder has a README with the data sources (pinned commits) and the command to run it.
 Requires Python 3 with numpy, scipy and pandas.
 
-## What is not here
-Personal and medical history, family material, and withheld project material are kept in the
-private Master only, by the owner's standing rules. We do not speak for the Vatican, the Pope or
-the Catholic Church.
+## Privacy and scope
+Personal and medical history, family material, and withheld project material remain private in the
+private Master, by the owner's standing rules. The public repository carries the scientific record.
+The Vatican, the Pope and the Catholic Church speak for themselves.
 
 *We believe God created the universe for mankind to marvel at and measure.*
