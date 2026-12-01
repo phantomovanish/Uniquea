@@ -13,11 +13,13 @@ These corrections supersede earlier figures in the Planck 1500 working record. T
 | Hardware | PC133 is USB | PC133 is SDR SDRAM, not USB | Encryption does not add bus bandwidth, so it does not cure a USB bottleneck. |
 | Novel extract (A08) | The extract labeled as chapters is novel chapters | It is cube-corner tetrahedron geometry | The filename and content need reconciliation; no corruption is inferred. |
 | Coupling bridge dimensions | Λ₈ = L⁶T⁻⁴, Λ₁₀ = L⁸T⁻⁶ | Λ₈ = L⁴T⁻⁴, Λ₁₀ = L⁶T⁻⁶ | The older values were two powers of velocity low (L²T⁻²). |
-| Bell inequality | Local deterministic seeds can exceed \|S\| = 2 | No; the CHSH local bound is 2 | Quantum mechanics reaches 2√2. The inner-product plenum derivation imported the quantum correlation and is withdrawn as circular. |
-| July relaxation law | The fixed-target decay can re-ignite | No; it returns monotonically to J* | dJ/dt = −(kπ²/c⁸)(J − J*). Architecture B adds separate growth, saturation, and rotation terms. |
+| Bell inequality | The inner-product plenum derivation claimed the 2√2 cap from the plenum | The derivation is circular; it imported the quantum correlation | The CHSH local bound is 2; quantum mechanics reaches 2√2. Local deterministic models cannot exceed 2. |
+| July relaxation law | The fixed-target decay was expected to return and then re-ignite | It returns monotonically to J* and cannot re-ignite without added terms | dJ/dt = −(kπ²/c⁸)(J − J*). Architecture B adds separate growth, saturation, and rotation terms. |
 | Energy-ratio status | PASS | PARTIAL (broad ladder unspecified) | The old grade is preserved verbatim in the private record. |
 | Cold Orb status | PARTIAL | OPEN (physical mechanism unestablished) | The old grade is preserved verbatim in the private record. |
 | Provenance | The archive excerpt definitely predated the Rack; the missing July ledger could not contain an alias key | Both claims retracted | A surviving excerpt does not prove precedence; a missing ledger cannot prove a negative. |
+
+*PASS, PARTIAL, and OPEN are the review's working grades; they are not a certification.*
 
 ## Take the QR
 
