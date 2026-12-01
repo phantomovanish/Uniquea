@@ -9,8 +9,11 @@ The two-page contact sheet for the ExCeLLenT project: one verified GitHub door, 
 | File | What it is |
 |---|---|
 | `ExCeLLenT_Link_Package_Corrected_2026-12-01.pdf` | The complete two-page package, ready to print or email as an attachment (41 KB) |
+| `ExCeLLenT_Link_Package_Desktop_2026-12-01.zip` | Desktop kit: the PDF, a one-page link board (`START_HERE.html`), Windows and Mac shortcuts, and a GitHub QR code |
 
 SHA-256: `87699baabf9b719d469dbf805b9cb7f481b757609981eb67e82f55bdb8e4e344`
+
+Desktop kit SHA-256: `3cfa553e9f95d77138b6ef2d9142ed33b1b2a9e677a547dee12de5823839a5f6`
 
 ## The links
 
