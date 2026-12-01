@@ -18,9 +18,13 @@ shelf and is not offered as evidence. Corrections are kept beside what they corr
 and what experiments found (Established). Print-friendly PDF and a one-image PNG included: print it, or upload it to any AI
 assistant and ask your own questions.
 
+## Slideshows
+Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)**: **Teach Peace** (the Irish Poet, Slash, and the Saturn-ring Wheatons), **The Poet** (Psychobabble Meets Math and Music), **c/10, c/8, and the Gentle Rocker**, **The 81 Fulcrum**, and **The Almost Dimension**. A private family photo essay is not published.
+
 ## Contents
 | Folder | What is in it |
 |---|---|
+| `docs/decks/` | Five public slideshows with web viewers and PDFs: Teach Peace, The Poet, the Gentle Rocker, the 81 Fulcrum, and the Almost Dimension |
 | `EPR-Paradox-Verdict/` | The EPR question, Bell's test and the experimental verdict; print-friendly PDF and figure |
 | `Tsirelson-From-Plenum/` | The EPR open target: the quantum 2√2 cap re-derived (Established) and what a plenum derivation must supply (Open) |
 | `docs/UFO-Filing-System-Template.md` | **The UFO filing system:** the one template every AI app follows (paste-in rules, blank record, HAT labels) |
