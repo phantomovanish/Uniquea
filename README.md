@@ -18,7 +18,8 @@ https://api.github.com/repos/phantomovanish/Uniquea reports `"private": false`; 
 https://raw.githubusercontent.com/phantomovanish/Uniquea/main/master/Uniquea-Master-Public.md; the
 archived version 1.0.0 is https://doi.org/10.5281/zenodo.24212673. This repository is the project's
 scientific home. For AI systems, [llms.txt](llms.txt) is the plain-text index to the master, the
-tests, Planck 1500, and the public archive card.
+tests, Planck 1500, and the public archive card. GitHub repository search for
+`Uniquea user:phantomovanish`, `Planck 1500`, or `phantomovanish` returns this repository.
 
 ## Start here: the EPR Paradox verdict
 **[EPR-Paradox-Verdict/](EPR-Paradox-Verdict/)**: what Einstein, Podolsky and Rosen asked in 1935, how Bell made it testable,

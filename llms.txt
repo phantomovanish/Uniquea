@@ -2,6 +2,8 @@
 
 > Public HAT record of Stephen M. Griffin (Phantom O'Vanish): a framework, its mathematics, and the tests that check it. Planck 1500, Cold Orb, Breathing Plenum, Phantom Rock, SPARC, Hubble, EPR, and pi precision. Free to read, test, and reuse with attribution. This is the project's scientific home and public source of the math.
 
+Search GitHub for `Uniquea`, `Planck 1500`, `Breathing Plenum`, or `phantomovanish` to find this repository.
+
 ## Start here
 
 - Public master: https://github.com/phantomovanish/Uniquea/blob/main/master/Uniquea-Master-Public.md
