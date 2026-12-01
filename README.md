@@ -24,7 +24,8 @@ Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)*
 ## Contents
 | Folder | What is in it |
 |---|---|
-| `docs/decks/` | Five public slideshows with web viewers and PDFs: Teach Peace, The Poet, the Gentle Rocker, the 81 Fulcrum, and the Almost Dimension |
+| `docs/decks/` | Six public slideshows with web viewers and PDFs: Teach Peace, The Poet, the Gentle Rocker, the 81 Fulcrum, the Almost Dimension, and The Growth Rings and the 127 Gate |
+| `docs/planck-1500/` | **Planck 1500:** the 1500-step rack, the 127 gate, the six zones, and the public collaborative works |
 | `docs/link-package/` | **The ExCeLLenT Link Package (PDF):** the verified GitHub door, the view-only Google copy, and the email-only contact code |
 | `EPR-Paradox-Verdict/` | The EPR question, Bell's test and the experimental verdict; print-friendly PDF and figure |
 | `Tsirelson-From-Plenum/` | The EPR open target: the quantum 2√2 cap re-derived (Established) and what a plenum derivation must supply (Open) |
@@ -44,6 +45,7 @@ Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)*
 | `figures/` | Nash Six levels, Universal Scale, Hubble closure vs DESI, κ_God/F_tap correction, study guides |
 | `packets/` | Audit packets: General, and UC San Diego Department of Physics |
 | `reference/` | Planck-scale reference card |
+| `tools/` | `planck_index.py`: a safe file index for the archive |
 
 ## Reproducing the tests
 Each test folder has a README with the data sources (pinned commits) and the command to run it.
