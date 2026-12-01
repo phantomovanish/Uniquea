@@ -30,7 +30,7 @@ Source: archive rows 105–114. The zone names are the archive's own; the glosse
 
 ## Corrections
 
-[Planck 1500 — Corrections and Errata](https://github.com/phantomovanish/Uniquea/tree/main/docs/planck-1500/corrections) — the checked corrections, with a printable QR card.
+[Planck 1500 — Corrections and Errata](https://github.com/phantomovanish/Uniquea/tree/main/docs/planck-1500/corrections) — the checked corrections, with a [printable QR card](https://github.com/phantomovanish/Uniquea/blob/main/docs/planck-1500/corrections/Planck_1500_Corrections_QR_Card.pdf).
 
 ## Collaborative works
 

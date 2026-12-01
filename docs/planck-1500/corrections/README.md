@@ -19,6 +19,12 @@ These corrections supersede earlier figures in the Planck 1500 working record. T
 | Cold Orb status | PARTIAL | OPEN (physical mechanism unestablished) | The old grade is preserved verbatim in the private record. |
 | Provenance | The archive excerpt definitely predated the Rack; the missing July ledger could not contain an alias key | Both claims retracted | A surviving excerpt does not prove precedence; a missing ledger cannot prove a negative. |
 
+## Take the QR
+
+[Printable QR card — one page, Letter](https://github.com/phantomovanish/Uniquea/blob/main/docs/planck-1500/corrections/Planck_1500_Corrections_QR_Card.pdf) — the corrections, the limits, and the next steps.
+
+![QR code for the Planck 1500 corrections page](Planck_1500_Corrections_QR_clean.png)
+
 ## What these corrections do not claim
 
 They do not recover original scores, authenticate aliases, constitute a formal HAT filing, measure 204 days of work or savings, or provide independent new-physics validation. They are corrections to arithmetic and wording, not a promotion of the model.
