@@ -13,7 +13,7 @@ The two-page contact sheet for the ExCeLLenT project: one verified GitHub door, 
 
 SHA-256: `87699baabf9b719d469dbf805b9cb7f481b757609981eb67e82f55bdb8e4e344`
 
-Desktop kit SHA-256: `3cfa553e9f95d77138b6ef2d9142ed33b1b2a9e677a547dee12de5823839a5f6`
+Desktop kit SHA-256: `caeb30aa15a5dd98d0f8ef6478d970c71714ab10d9c594664594f80f508e898f`
 
 ## The links
 
