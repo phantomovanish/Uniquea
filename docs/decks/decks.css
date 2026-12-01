@@ -387,3 +387,7 @@ h1 {
   .slide-stack figure { break-inside: avoid; border: 0; }
   .slide-stack figcaption { color: #000; }
 }
+
+/* Project contact card (landing) */
+.landing-card .contact-qr { display: block; width: 220px; max-width: 100%; height: auto; margin: 12px 0 8px; border: 1px solid #e3ddd1; background: #fff; }
+.landing-card .contact-email { font-weight: 600; word-break: break-all; }
