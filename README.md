@@ -18,6 +18,9 @@ shelf and is not offered as evidence. Corrections are kept beside what they corr
 and what experiments found (Established). Print-friendly PDF and a one-image PNG included: print it, or upload it to any AI
 assistant and ask your own questions.
 
+## The public archive card
+**[One page, Letter](docs/link-package/archive/Uniquea_Public_Archive_QR_Card.pdf)**: the QR opens this repository itself, not a landing page. Print it or attach it to an email. The card lists the master, the tests, the data, the workbooks, the figures, the audit packets, the EPR work, and the Planck 1500 rack and its corrections.
+
 ## Slideshows
 Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)**: **Teach Peace** (the Irish Poet, Slash, and the Saturn-ring Wheatons), **The Poet** (Psychobabble Meets Math and Music), **c/10, c/8, and the Gentle Rocker**, **The 81 Fulcrum**, and **The Almost Dimension**. A private family photo essay is not published.
 
@@ -26,7 +29,7 @@ Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)*
 |---|---|
 | `docs/decks/` | Six public slideshows with web viewers and PDFs: Teach Peace, The Poet, the Gentle Rocker, the 81 Fulcrum, the Almost Dimension, and The Growth Rings and the 127 Gate |
 | `docs/planck-1500/` | **Planck 1500:** the 1500-step rack, the 127 gate, the six zones, and the public collaborative works |
-| `docs/link-package/` | **The ExCeLLenT Link Package (PDF):** the verified GitHub door, the view-only Google copy, and the email-only contact code |
+| `docs/link-package/` | **The public archive card (PDF)** — one page, opens this repository — and the ExCeLLenT contact sheet with the view-only Google copy and the email-only contact code |
 | `EPR-Paradox-Verdict/` | The EPR question, Bell's test and the experimental verdict; print-friendly PDF and figure |
 | `Tsirelson-From-Plenum/` | The EPR open target: the quantum 2√2 cap re-derived (Established) and what a plenum derivation must supply (Open) |
 | `docs/UFO-Filing-System-Template.md` | **The UFO filing system:** the one template every AI app follows (paste-in rules, blank record, HAT labels) |

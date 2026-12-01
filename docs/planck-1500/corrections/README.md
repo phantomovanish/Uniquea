@@ -21,11 +21,15 @@ These corrections supersede earlier figures in the Planck 1500 working record. T
 
 *PASS, PARTIAL, and OPEN are the review's working grades; they are not a certification.*
 
-## Take the QR
+## Take the archive card
 
-[Printable QR card — one page, Letter](https://github.com/phantomovanish/Uniquea/blob/main/docs/planck-1500/corrections/Planck_1500_Corrections_QR_Card.pdf) — the corrections, the limits, and the next steps.
+[Printable public archive card — one page, Letter](../../link-package/archive/Uniquea_Public_Archive_QR_Card.pdf) — the total work, with this corrections page inside it.
 
-![QR code for the Planck 1500 corrections page](Planck_1500_Corrections_QR_clean.png)
+![QR code for the public Uniquea archive](../../link-package/archive/Uniquea_Public_Archive_QR_clean.png)
+
+The QR opens the public repository itself: <https://github.com/phantomovanish/Uniquea>. It does not open this corrections page, a link board, or a chat link. Scan it, then follow **Planck 1500 and corrections** from the repository.
+
+The earlier corrections-page QR is retired. One archive code now serves every page.
 
 ## What these corrections do not claim
 
