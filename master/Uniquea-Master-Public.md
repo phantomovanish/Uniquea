@@ -964,7 +964,7 @@ in the October 18 packet), but its duration was never computed.
   below about 2.5%, the data limit today (3.2), is a factor of 20 (ln 20 = 3.00):
   - With the limit cycle's Floquet multiplier 0.0432 (3.1): **0.95 cycles** (1.47 cycles to 1%).
   - With the Lila damping (Q ≈ 115; amplitude e-folds every 1/(2πε_L) = 36.6 cycles): **110 cycles**
-    (169 cycles to 1%).
+    (143 cycles to 1% from the 50% start; 169 from a 100% start).
 - *In years (Candidate bound):* the data see no wobble back to z ≈ 2.33, when the universe was about
   2.8 billion years old (flat ΛCDM, Ωm = 0.31; today 13.85). If the smoothing finished by then, the
   wobble period is at most about 3 billion years (Floquet) or about 26 million years (Lila).
