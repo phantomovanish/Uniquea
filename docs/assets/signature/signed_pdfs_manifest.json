@@ -1,0 +1,164 @@
+{
+  "project": "Uniquea / Project UFO",
+  "owner": "Stephen M. Griffin / Phantom O'Vanish",
+  "note": "PDF signature manifest. Deck PDFs are rebuilt from signed slides; tribute PDFs carry the 8% watermark.",
+  "entries": [
+    {
+      "path": "docs/decks/assets/81-fulcrum/81-fulcrum.pdf",
+      "original_sha256": "d43ceb1e11b2a60c225781dbecd00b7d33799b47b3bc4dfeb7687c894ccb80b2",
+      "signed_sha256": "8b29029e32b2cc04a3a1d04a9ce6a1caa034fdcb45a4cca6f2bf96e770403448",
+      "signed_at": "2026-12-02T08:11:52.418384+00:00",
+      "mode": "deck-rebuild",
+      "pages": 8,
+      "source": "docs/decks/assets/81-fulcrum/slides",
+      "page_size": "1280 x 720 pt"
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/almost-dimension.pdf",
+      "original_sha256": "82fdcc20461ec929ef5cf4eb8a26febcc3b90063f1985be2101bdf7f8e0130cc",
+      "signed_sha256": "6f6f3800fcebd9043630c1c14a87f07eba86c763c4be96d128a067b11fdca5c3",
+      "signed_at": "2026-12-02T08:11:52.544426+00:00",
+      "mode": "deck-rebuild",
+      "pages": 8,
+      "source": "docs/decks/assets/almost-dimension/slides",
+      "page_size": "1280 x 720 pt"
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/gentle-rocker.pdf",
+      "original_sha256": "9d2130db278829b3efce1a803ed5c9a0d99422f2b44d52b824df30870177b274",
+      "signed_sha256": "c8ecfbbdc727ebf2982f3f99d64d45f942218c2602447c1e32723aa0837dd60f",
+      "signed_at": "2026-12-02T08:11:52.673554+00:00",
+      "mode": "deck-rebuild",
+      "pages": 8,
+      "source": "docs/decks/assets/gentle-rocker/slides",
+      "page_size": "1280 x 720 pt"
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/growth-rings-127-gate.pdf",
+      "original_sha256": "3b7f29f6f7460751ef5b955945fff9d82c1e100d56eef742b16b42d1530c322d",
+      "signed_sha256": "4e4fc3e0e6032456cb94290b45a8ee8d2339ac216ef3e7214c8668013b2e9d06",
+      "signed_at": "2026-12-02T08:11:52.931457+00:00",
+      "mode": "deck-rebuild",
+      "pages": 16,
+      "source": "docs/decks/assets/growth-rings-127-gate/slides",
+      "page_size": "1281 x 720 pt"
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/teach-peace.pdf",
+      "original_sha256": "cc4ce49fcb6623b4e8773e1a29f6aca2787348eb78edd3fbf27c91cd65e5a807",
+      "signed_sha256": "915f29c0a151c649ab2b1cd63ced751bfb41d35ba6806794e62c269961c5b51e",
+      "signed_at": "2026-12-02T08:11:53.065500+00:00",
+      "mode": "deck-rebuild",
+      "pages": 8,
+      "source": "docs/decks/assets/teach-peace/slides",
+      "page_size": "1280 x 720 pt"
+    },
+    {
+      "path": "docs/decks/assets/the-poet/the-poet.pdf",
+      "original_sha256": "55d365e85be342f6652a82cae4b091a75dde6dd6b9bd976f64634948982d6868",
+      "signed_sha256": "d461aa2d0c5637a26f938a66a3430f7221b3111a87be857ed8c646c8cd70cbb5",
+      "signed_at": "2026-12-02T08:11:53.210772+00:00",
+      "mode": "deck-rebuild",
+      "pages": 9,
+      "source": "docs/decks/assets/the-poet/slides",
+      "page_size": "1280 x 720 pt"
+    },
+    {
+      "path": "docs/tributes/ljhr-bill-reed/LJHR_Bill_Reed_Tribute_Card_1.pdf",
+      "original_sha256": "8542e16caa8e08bb96eb4c675348f10164b625b4208ff214fc25b450ee95d939",
+      "signed_sha256": "b2bf464370d205564739692ed50d2aa4959c5486cc74c2e5a8f6a5a1cf3bde72",
+      "signed_at": "2026-12-02T08:11:53.719315+00:00",
+      "mode": "tribute-watermark",
+      "pages": 1,
+      "dpi": 300,
+      "width_ratio": 0.24,
+      "opacity": 0.08,
+      "y_ratio": 0.68
+    },
+    {
+      "path": "docs/tributes/ljhr-bill-reed/LJHR_Bill_Reed_Tribute_Cards.pdf",
+      "original_sha256": "5120781beac3804fecaec12032ea71be21d2a43aec80838a000c57b3393def25",
+      "signed_sha256": "ca3a717da962919e8e75a6bd8da5874e7301d7a4867fb3ed9007cd93eb58a478",
+      "signed_at": "2026-12-02T08:11:55.861587+00:00",
+      "mode": "tribute-watermark",
+      "pages": 1,
+      "dpi": 300,
+      "width_ratio": 0.24,
+      "opacity": 0.08,
+      "y_ratio": 0.68
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Card_1.pdf",
+      "original_sha256": "3250ffc102d497c5a8a61a030d2d7eff3ce5d7dff3331bb28ef7f80732ecdd85",
+      "signed_sha256": "dd58cdcffe1613f1c5109668f6e2a5753ed6a4d9ed761be159e9c9146853898d",
+      "signed_at": "2026-12-02T08:11:57.260904+00:00",
+      "mode": "tribute-watermark",
+      "pages": 1,
+      "dpi": 300,
+      "width_ratio": 0.24,
+      "opacity": 0.08,
+      "y_ratio": 0.68
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Card_2.pdf",
+      "original_sha256": "1bf95e70c458fcb47e673356be841e4d71009deb6bc2a60a007e9355581d2553",
+      "signed_sha256": "5650dc26718a1afdc940632bd40d118af06ed0a15926624ce7e3b13d745ea1e4",
+      "signed_at": "2026-12-02T08:11:58.681283+00:00",
+      "mode": "tribute-watermark",
+      "pages": 1,
+      "dpi": 300,
+      "width_ratio": 0.24,
+      "opacity": 0.08,
+      "y_ratio": 0.68
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Card_3.pdf",
+      "original_sha256": "1821996dc4503568e6a776f284b025d2f5b026ee0dd8872257a8f7e2d109462c",
+      "signed_sha256": "d78d4e2c7e14fc27361290d29d5f45759476c20a6cc0ad799ffb4bc5d6bb4af4",
+      "signed_at": "2026-12-02T08:12:00.133683+00:00",
+      "mode": "tribute-watermark",
+      "pages": 1,
+      "dpi": 300,
+      "width_ratio": 0.24,
+      "opacity": 0.08,
+      "y_ratio": 0.68
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Card_4.pdf",
+      "original_sha256": "68cce895281cc457921932ef189c0148acd33b8c349a06c35fcbd40bb0bb5aaa",
+      "signed_sha256": "083a21376825557141d31dafd75db521458f872d7d2c81e1a67fe99711147857",
+      "signed_at": "2026-12-02T08:12:01.702204+00:00",
+      "mode": "tribute-watermark",
+      "pages": 1,
+      "dpi": 300,
+      "width_ratio": 0.24,
+      "opacity": 0.08,
+      "y_ratio": 0.68
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Tribute_Cards.pdf",
+      "original_sha256": "6c28680216a0bbd9ce9262589d67d1ec99b42535c119f1b76860c96451c2aff3",
+      "signed_sha256": "61787283a199e2cbcc94f85b2e352bfbb180697570db8174613778d3cf343f37",
+      "signed_at": "2026-12-02T08:12:07.804776+00:00",
+      "mode": "tribute-watermark",
+      "pages": 1,
+      "dpi": 300,
+      "width_ratio": 0.24,
+      "opacity": 0.08,
+      "y_ratio": 0.68
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Tribute_Poster.pdf",
+      "original_sha256": "82b0905b36c2d9bb758b65079ac223b57590e84b83e71f5bded23a9a80d33c9f",
+      "signed_sha256": "44ec78a727f48eb89191f661ec40a59e0347dbb3cc7fb568f117544eb3d4b704",
+      "signed_at": "2026-12-02T08:12:18.133126+00:00",
+      "mode": "tribute-watermark",
+      "pages": 1,
+      "dpi": 200,
+      "width_ratio": 0.24,
+      "opacity": 0.08,
+      "y_ratio": 0.68
+    }
+  ],
+  "updated": "2026-12-02T08:12:18.133167+00:00"
+}

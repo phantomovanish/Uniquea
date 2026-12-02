@@ -63,10 +63,10 @@ The Fixx released “One Thing Leads to Another” in 1983: US release 18 August
 | File | What it is |
 |---|---|
 | `index.html` | The public tribute page |
-| `LJHR_Bill_Reed_Tribute_Cards.pdf` | One Letter page, four cards, print-and-cut |
-| `LJHR_Bill_Reed_Tribute_Card_1.pdf` | Single 3.5 × 5 in card |
-| `LJHR_Bill_Reed_Tribute_Cards.png` | Letter sheet preview, 2448 × 3168 px |
-| `LJHR_Bill_Reed_Tribute_Card_1.png` | Single-card preview, 1008 × 1440 px |
+| `LJHR_Bill_Reed_Tribute_Cards.pdf` | One Letter page, four cards, print-and-cut, signed |
+| `LJHR_Bill_Reed_Tribute_Card_1.pdf` | Single 3.5 × 5 in card, signed |
+| `LJHR_Bill_Reed_Tribute_Cards.png` | Letter sheet preview, 2448 × 3168 px, signed |
+| `LJHR_Bill_Reed_Tribute_Card_1.png` | Single-card preview, 1008 × 1440 px, signed |
 | `LJHR_Bill_Reed_Tribute_Cards.html` | Source for the sheet |
 | `build_cards.py` | Rebuilds the PDFs and PNGs |
 | `Uniquea_Public_Archive_QR_clean.png` | The archive QR |
@@ -80,6 +80,7 @@ The Fixx released “One Thing Leads to Another” in 1983: US release 18 August
 | QR from card PNG | Decodes to `https://github.com/phantomovanish/Uniquea` |
 | QR from sheet PDF at 150 dpi | Decodes to `https://github.com/phantomovanish/Uniquea` |
 | QR from single-card PDF at 200 dpi | Decodes to `https://github.com/phantomovanish/Uniquea` |
+| Owner signature | Handwritten watermark on the card sheet and single-card PNGs; the public page footer carries the signature block |
 | Public repository API | `private: false`, `visibility: public` |
 | LJHR endorsement | Independent tribute; Bill Reed and LJHR are credited, not claimed |
 

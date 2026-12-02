@@ -1,0 +1,1429 @@
+{
+  "project": "Uniquea / Project UFO",
+  "owner": "Stephen M. Griffin / Phantom O'Vanish",
+  "note": "Signature placement manifest for owner-made art. QR codes and third-party art are excluded.",
+  "entries": [
+    {
+      "path": "docs/decks/assets/81-fulcrum/cover-thumb.jpg",
+      "mode": "derived-thumbnail",
+      "source": "docs/decks/assets/81-fulcrum/cover.jpg",
+      "source_sha256": "4a48322c820df27c574120b097b40c9c96c09d23dfb507047226932c712fbdd5",
+      "signed_sha256": "f13d4010cdd2c4aacdf88bde5f4ed32c387ce2ad7ca5c99bc8e0ecc1d41b8e54",
+      "signed_at": "2026-12-02T08:07:06.725620+00:00"
+    },
+    {
+      "path": "docs/decks/assets/81-fulcrum/cover.jpg",
+      "original_sha256": "2b59ad28cd34e5f6cfe4abb605d5d748dda5081244c33fffd984a64646c5caa6",
+      "signed_sha256": "4a48322c820df27c574120b097b40c9c96c09d23dfb507047226932c712fbdd5",
+      "signed_at": "2026-12-02T08:06:41.233772+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 589,
+        "y": 623,
+        "width": 102,
+        "height": 72
+      }
+    },
+    {
+      "path": "docs/decks/assets/81-fulcrum/slides/slide-01.jpg",
+      "original_sha256": "5bc492a130e398bc19b734e6d98056b7bf554a5a1684c9e70222762b60d54cb8",
+      "signed_sha256": "ada56698a8d7ba8638e0d0843d318462fdb34be77027f890d26f0c7e240971c4",
+      "signed_at": "2026-12-02T08:06:41.938402+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/81-fulcrum/slides/slide-02.jpg",
+      "original_sha256": "bc72f605c757fba18337beecc73359266661a4aee464f6fdc15297a1d19dcd1b",
+      "signed_sha256": "8167b5a936a4fd6d046853f3d574614c0196e014f2045cf5b8788a3d05328f68",
+      "signed_at": "2026-12-02T08:06:42.044187+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/81-fulcrum/slides/slide-03.jpg",
+      "original_sha256": "4b08a26137be8f21cc6b1656f2034e4cd99b20e0e4a423368176707d8662fb7f",
+      "signed_sha256": "80ba9de76ea8be0731333300133aeb104f06b926dacb71bcc3ac949377f61a3c",
+      "signed_at": "2026-12-02T08:06:42.146485+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/81-fulcrum/slides/slide-04.jpg",
+      "original_sha256": "b431f63a893c57ec17be3b42c3688a775b1043b54ba2287b5840f61d98b94e41",
+      "signed_sha256": "451bd1cd34475d4bff275f26d7bdff2f603e91b4dbb856dde5b029726c95ee24",
+      "signed_at": "2026-12-02T08:06:42.248065+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/81-fulcrum/slides/slide-05.jpg",
+      "original_sha256": "d99cbb65436793c6d947b42df323683f4794e682743edfc0e4da56db31275bed",
+      "signed_sha256": "8f670a25fa899d6db5a92ca70a25a92cab6eeda0f9a96510e0fff4e8b4030ec8",
+      "signed_at": "2026-12-02T08:06:42.356939+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/81-fulcrum/slides/slide-06.jpg",
+      "original_sha256": "bf4987b7d96b236b010fd26bf0532a210c06ec5b98bc7cc22c3733f3dd49476f",
+      "signed_sha256": "143fa575621ef7f8cd26be3fcaf740901807b5f66f186e20e8ae24af615ffa19",
+      "signed_at": "2026-12-02T08:06:42.461988+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/81-fulcrum/slides/slide-07.jpg",
+      "original_sha256": "589ce5873c89a7a4d61f49a4545be43d6bfb3e01ab0cc8c6907339b0fa36d7ec",
+      "signed_sha256": "7c60f51411b788fafb520519b417e12ba517a49abb951c52dd4918c7cfeedc96",
+      "signed_at": "2026-12-02T08:06:42.564293+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/81-fulcrum/slides/slide-08.jpg",
+      "original_sha256": "1e431650e0173e7b3c384738917e160e5b935e5b2aa54127faa9502c31c0dad0",
+      "signed_sha256": "af6c1e03327c15190288e079073e7a643f1e316e9234e35f022283e9836a8566",
+      "signed_at": "2026-12-02T08:06:42.668370+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/cover-thumb.jpg",
+      "mode": "derived-thumbnail",
+      "source": "docs/decks/assets/almost-dimension/cover.jpg",
+      "source_sha256": "55349740db0fa42de188212afb51715f16e70e4a1b5f836ea8279fbb2599c0fc",
+      "signed_sha256": "6bfb012ddbe6e4ed8f3c5db9e0ae58070a238fc6dd822df83e84ec426d936d94",
+      "signed_at": "2026-12-02T08:07:06.755813+00:00"
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/cover.jpg",
+      "original_sha256": "5e37e3e886e921e61e5726f17d441af3f01a6e4ee8671688ab75dbd8d08bf52b",
+      "signed_sha256": "55349740db0fa42de188212afb51715f16e70e4a1b5f836ea8279fbb2599c0fc",
+      "signed_at": "2026-12-02T08:06:41.354517+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 589,
+        "y": 623,
+        "width": 102,
+        "height": 72
+      }
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/slides/slide-01.jpg",
+      "original_sha256": "b42d392a956842e80752987957bfb9eb62873d6b5a0002135712af50c46859a4",
+      "signed_sha256": "50718d1cacff288d8ff0ffc56894aeaa399127737da7358bc8f5806fb848505d",
+      "signed_at": "2026-12-02T08:06:42.787128+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/slides/slide-02.jpg",
+      "original_sha256": "127446c0a8b404d7871fe8a5991613c63097261e49c987f84ffb5e1b028d9b86",
+      "signed_sha256": "896b727a977e6561f87b267846b2c52f63bb953b571fcfb762a625882dc0a274",
+      "signed_at": "2026-12-02T08:06:42.888568+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/slides/slide-03.jpg",
+      "original_sha256": "6ddc031950c08c4da770d7da5ed6c2f2a96f7a13b9b91234a5d1532b4fad67a7",
+      "signed_sha256": "5a8085d4c0db427c9290449dc1f276964f53e36d644ee81fb551572157c0ab4a",
+      "signed_at": "2026-12-02T08:06:42.988786+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/slides/slide-04.jpg",
+      "original_sha256": "5e632b4ded18cdd97cc97dd1a643a46d7bf0adae6d9a8ebd7dabdea07e142c21",
+      "signed_sha256": "c59f6db1cdc20d0724565aa8a9f308c419020cb7c1a672a47cdaaeccf21f6446",
+      "signed_at": "2026-12-02T08:06:43.090592+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/slides/slide-05.jpg",
+      "original_sha256": "61cc7214d31bdeeda0399d9d5f510dd5c74f96ab5355e214fc8dc8198a85cf66",
+      "signed_sha256": "64d90c65ffa51047a847b46c47f66b62da45b39916309f355b11008b34e00d60",
+      "signed_at": "2026-12-02T08:06:43.192299+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/slides/slide-06.jpg",
+      "original_sha256": "dd41c003bd38f8d8903911d6e5c4ef2e2d008ea9968e5918b21b2205d015f922",
+      "signed_sha256": "eb4fa1c86caf74f304991e50aafa5e5fb53949216ab3207f6a65f1a434e439a3",
+      "signed_at": "2026-12-02T08:06:43.293479+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/slides/slide-07.jpg",
+      "original_sha256": "a8bd06596140289ebb57ad7843866d8628355238c9deed1b784612188cead77f",
+      "signed_sha256": "07e909969975b50dd3768af66554ba0b681cd48f744cd1e0f5c703d3f1063bc7",
+      "signed_at": "2026-12-02T08:06:43.395712+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/almost-dimension/slides/slide-08.jpg",
+      "original_sha256": "d4c6686fff07fb69b5dcea00f6711bfa0b71c17b3ef1fb50da98aac15ccfbdc0",
+      "signed_sha256": "dced95fe936fa3a8b5b1aae03c786dfe530b99a4ec2327f78796ee62e61c2f87",
+      "signed_at": "2026-12-02T08:06:43.506689+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/cover-thumb.jpg",
+      "mode": "derived-thumbnail",
+      "source": "docs/decks/assets/gentle-rocker/cover.jpg",
+      "source_sha256": "5e12d0693e4c9d506084f52aaa618efbf97881e74591112f05183cfcf4011ca1",
+      "signed_sha256": "36831d14f95315682833f33e39a5ceab5457b4066f2f64aa05a4d71bb7be0d46",
+      "signed_at": "2026-12-02T08:07:06.781782+00:00"
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/cover.jpg",
+      "original_sha256": "8e190b3ff284a0034cb1090c295c805bcc38731da98cb626c872126609d25546",
+      "signed_sha256": "5e12d0693e4c9d506084f52aaa618efbf97881e74591112f05183cfcf4011ca1",
+      "signed_at": "2026-12-02T08:06:41.463840+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 589,
+        "y": 623,
+        "width": 102,
+        "height": 72
+      }
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/slides/slide-01.jpg",
+      "original_sha256": "9d930b0c24fd31d8039475510e2030f28ad1773a1476f22f4ce9974e970a2a4f",
+      "signed_sha256": "24b4e5b6601d61b4dcf18dc5ead15ebe6a1b3313ff3889c482c8fffe42d2cc1c",
+      "signed_at": "2026-12-02T08:06:43.616026+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/slides/slide-02.jpg",
+      "original_sha256": "c39b25fd6e7d9849d7bf50f10908dcbf5e898ea4ffd5f67081cf7be74c1d81b0",
+      "signed_sha256": "5fa8f458444d1cdca987ef985dfb6816ba70bd69f4e650165738a018a0ee6022",
+      "signed_at": "2026-12-02T08:06:43.719959+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/slides/slide-03.jpg",
+      "original_sha256": "729e910dfa78db279bea03f315796aff4175d44a91b84375a008c636a2527fd0",
+      "signed_sha256": "89633fcccf40e89b81384998b3a5c2f3e394ae35019de914dd3c1795f5774716",
+      "signed_at": "2026-12-02T08:06:43.825112+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/slides/slide-04.jpg",
+      "original_sha256": "261e5904ce75d0d3e7f14dcc7a817c73844e5b6513c3d4d02d29ff16212e4e1b",
+      "signed_sha256": "13a00a548f6e821a0bc26ac68b0de8ada4af4532645f3f41e31f6bf5c5906a92",
+      "signed_at": "2026-12-02T08:06:43.929194+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/slides/slide-05.jpg",
+      "original_sha256": "d4f17f3ff98c8e2a82c325dfc68f930bd0f89ad51350253d5f66670f8de648e3",
+      "signed_sha256": "5a942131ed044154ffd0a3ff2134adaedd3e56402d0a75b1d60132d5b66aae52",
+      "signed_at": "2026-12-02T08:06:44.032776+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/slides/slide-06.jpg",
+      "original_sha256": "e2cd833d1bdebceefcdbeef843fa32eaeeba06d84e21bdf9af9f547c9686f1a5",
+      "signed_sha256": "5acbfc62d1f44b530044c4f58c01198f0106251d1216463582f0e87e4cca00dd",
+      "signed_at": "2026-12-02T08:06:44.137072+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/slides/slide-07.jpg",
+      "original_sha256": "60432d46f90de5cd7509005a8192a128605e5405a0db0b6f941b38e3d0f7cfd6",
+      "signed_sha256": "85788461aaf3b538cbdd63cfc57b450a808fa976e563be699278f81eed203288",
+      "signed_at": "2026-12-02T08:06:44.240519+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/gentle-rocker/slides/slide-08.jpg",
+      "original_sha256": "a19633d8ac6c63f201b349d6b4efc828c7788f4c8df2933abf46166d9e017a2d",
+      "signed_sha256": "f73295d96aba4c19ae21da454f5ea94a1234be51c59c69ca3745aa115db6f5b2",
+      "signed_at": "2026-12-02T08:06:44.345945+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/cover-thumb.jpg",
+      "mode": "derived-thumbnail",
+      "source": "docs/decks/assets/growth-rings-127-gate/cover.jpg",
+      "source_sha256": "b27170db63f975cc1f9e0fa169b08bec9b24ea1f19bbcc99fafb3582d85d37b5",
+      "signed_sha256": "e72407ce289984fab6de08d7700591405ab175ce5eff3ce50e3ba1ea43c55a4a",
+      "signed_at": "2026-12-02T08:07:06.811074+00:00"
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/cover.jpg",
+      "original_sha256": "9b07bb156b285baf5abe6fdcee6381c1b4c2873b3756713d38c02d837922fade",
+      "signed_sha256": "b27170db63f975cc1f9e0fa169b08bec9b24ea1f19bbcc99fafb3582d85d37b5",
+      "signed_at": "2026-12-02T08:06:41.576821+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 589,
+        "y": 623,
+        "width": 102,
+        "height": 72
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-01.jpg",
+      "original_sha256": "9b07bb156b285baf5abe6fdcee6381c1b4c2873b3756713d38c02d837922fade",
+      "signed_sha256": "e834aca8465476af76e4308938db08e153d1196cc7e1c202a6f49c74e12ac271",
+      "signed_at": "2026-12-02T08:06:44.463270+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-02.jpg",
+      "original_sha256": "bcef04499446e238fdadfa8c765bd0a153e1f94248e94ad623b06f80d21b1309",
+      "signed_sha256": "93107dbbd3c5ade18d8fc780f60576ac6d47e5dd3d7fe0b755083162720b7c03",
+      "signed_at": "2026-12-02T08:06:44.563329+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-03.jpg",
+      "original_sha256": "ee9b9b4e0e4de9854cbc2bfea1744af775ca6ae698ab58df97e2b9142903f527",
+      "signed_sha256": "10faeb299a4ed7b8164ee4045627fae9c41527a4cbd89af863dedeeaabd741cd",
+      "signed_at": "2026-12-02T08:06:44.665963+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-04.jpg",
+      "original_sha256": "55200c6961e1e372279e89a5acc2c1115b00c2295b343cf6d8b7273a56dbebac",
+      "signed_sha256": "547836e595ccc25f7a80ab7d1e8123ad6545d7103735aeaf479b40dd3fb57b54",
+      "signed_at": "2026-12-02T08:06:44.768997+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-05.jpg",
+      "original_sha256": "4dcfebbdf2d73fa1d7a23cfb53a7f42905064e0cbd55f666fa8d2cf3dfc333d1",
+      "signed_sha256": "69698c7fc66a5e0f911c360ab1e20a9f70075adfebaf68c443cd21927452331b",
+      "signed_at": "2026-12-02T08:06:44.870894+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-06.jpg",
+      "original_sha256": "45830133cd74ab2fb1ab9e471550c0223d5c83a877bd0f9962d798ee3c9ba069",
+      "signed_sha256": "8f1033513129a8a1cf66b1b41eecd2527374c32c029848999b30a350b6786502",
+      "signed_at": "2026-12-02T08:06:44.969930+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-07.jpg",
+      "original_sha256": "fd46d8d89fe84cede012c8fc4ee3415164fb4a7b735aa9ec2d1f7c4b758cbd30",
+      "signed_sha256": "63048ddf916ac2f5603409d9bd21834397d87986d19541891951c18587ab346f",
+      "signed_at": "2026-12-02T08:06:45.071980+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-08.jpg",
+      "original_sha256": "310771f826b547d906158917ed28bb3e4d9c210b4607e2ad8ff6c4b2ee50a2bf",
+      "signed_sha256": "6498c2846e93a834a4d47664f52c28c6288cd2ede957cb8752cbbb756e51b042",
+      "signed_at": "2026-12-02T08:06:45.170971+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-09.jpg",
+      "original_sha256": "b0f20deddd0e30519fd99fae19d78fa23cee4fad3f178dd54fff3e765cce6db2",
+      "signed_sha256": "b13a2fb9ea36b08dd7fffc0eb384650fca778d03202d74846565d394dafcaf3e",
+      "signed_at": "2026-12-02T08:06:45.270083+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-10.jpg",
+      "original_sha256": "c80a0699f76b2cb3fce5608f17b9ead78df5f59e79dcec7d223a0617672b8c9d",
+      "signed_sha256": "1564fe5ab84c252e08891b90b79a46eb7ceb02687910c5e18e9e35cc9c71ad8b",
+      "signed_at": "2026-12-02T08:06:45.370511+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-11.jpg",
+      "original_sha256": "726b4b69445ae70c822480f7fca948ad664f6e92c193867b39da7d87a14b4711",
+      "signed_sha256": "332dbbda88d066a536bea5029e48f5529ef4a1a4c6addff88764d352cf995de2",
+      "signed_at": "2026-12-02T08:06:45.470110+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-12.jpg",
+      "original_sha256": "ae357e24d18de6149c0bbc981ae3604630fabd03871e8484e5235b9ee8ea0cc1",
+      "signed_sha256": "8a514bc5fc4d8d23806550457f323a597dab15624b0660413d456db412b7be6d",
+      "signed_at": "2026-12-02T08:06:45.574633+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-13.jpg",
+      "original_sha256": "d89bc82e342a6b58147e1bc040dfc8ebe49367196102220175bba0acb1d132e6",
+      "signed_sha256": "313a30ee9349488edfe31d28da3a8299c3829cce0a3d0368b81c743275ef4cf2",
+      "signed_at": "2026-12-02T08:06:45.675678+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-14.jpg",
+      "original_sha256": "f4da1b4f0c6a264e7b441ea92175c709d556240b85d261d02cc14daeb060fded",
+      "signed_sha256": "221eeae7e12aac28db41bbd4b2b3942ffbabc445b2bb9cb25df57d0140c59933",
+      "signed_at": "2026-12-02T08:06:45.776282+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-15.jpg",
+      "original_sha256": "1d6b4f6db2c1ef70ade6295bda13671c2da67742b19727d368015270c0191605",
+      "signed_sha256": "38ad0bcafa7e6fb19292890231fb4e9cebfb92c7f7569063f1faf491856b18e6",
+      "signed_at": "2026-12-02T08:06:45.876765+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/growth-rings-127-gate/slides/slide-16.jpg",
+      "original_sha256": "8e300455dfe336916912d0ae0e21bbe00a541420c9307ac391f7cf4fbec3aac8",
+      "signed_sha256": "3c974034302ecf9077bdf86819ac7795ce30b6a393dc1a09d8bca69752b2013a",
+      "signed_at": "2026-12-02T08:06:45.975476+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 596,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/cover-thumb.jpg",
+      "mode": "derived-thumbnail",
+      "source": "docs/decks/assets/teach-peace/cover.jpg",
+      "source_sha256": "f07452611a55a4e50c19316ba64328e804ccd409b966248964bc7e8d08ce54a2",
+      "signed_sha256": "0fe95c7a3bde52f0aa520a7cd8d1eac594af1be92a4ad82f31c7cd288271f1bd",
+      "signed_at": "2026-12-02T08:07:06.837987+00:00"
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/cover.jpg",
+      "original_sha256": "815f159411b0e17b402690e1f82b4741605c6f2fec3296efe598bb1f1fb203b1",
+      "signed_sha256": "f07452611a55a4e50c19316ba64328e804ccd409b966248964bc7e8d08ce54a2",
+      "signed_at": "2026-12-02T08:06:41.692596+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 589,
+        "y": 623,
+        "width": 102,
+        "height": 72
+      }
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/slides/slide-01.jpg",
+      "original_sha256": "6a1d258d0510cc7428df8a8ffec0b979cb03bb96bec827beb5f0375cf433a1ad",
+      "signed_sha256": "08484034238a0be7bd8ba55ee6d13da3c261df4117d1d57bb1709f82d85ea1bf",
+      "signed_at": "2026-12-02T08:06:46.092918+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/slides/slide-02.jpg",
+      "original_sha256": "d9d2c59c0780596b33e531924a8517ecb931f3f23d4824f07f3979c4dc6a0586",
+      "signed_sha256": "77285a778c595d5eeea5010b176a1197cf639fa2d50851bb61f1b7989f78ba6e",
+      "signed_at": "2026-12-02T08:06:46.196900+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/slides/slide-03.jpg",
+      "original_sha256": "ada5e0c1bca18f30a6ebacff8ed4ca4f2ec94c025356835ffe816df2808ad1f9",
+      "signed_sha256": "bc029fc29b4f5b1dc38a431c71112791391f2da23095e1c320433b47f26ef2f5",
+      "signed_at": "2026-12-02T08:06:46.302650+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/slides/slide-04.jpg",
+      "original_sha256": "50ab59f4770a54793f79a7404c7e6fbd9bcafbf960185f65d4130f73de940257",
+      "signed_sha256": "95a2619216b06ff68d5ad33b1020e579480e6955302acdcceaf295da1cbc7e3e",
+      "signed_at": "2026-12-02T08:06:46.408103+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/slides/slide-05.jpg",
+      "original_sha256": "4aaa413c6212d0a160b5cc77e6700741f0ee6ad84d228d429314b6155f33ff29",
+      "signed_sha256": "c1fcdb2ed61b08bf4b3bcbae5954f87759abe4c1e57f49b1cc2274491ff8dedc",
+      "signed_at": "2026-12-02T08:06:46.511926+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/slides/slide-06.jpg",
+      "original_sha256": "2aae6974f29d9e8708bd3a856c4caf21ba30abb4fa46b88eba1248f558b4f2d9",
+      "signed_sha256": "6b1e1bcc9abe89d47bdc65df294ad1f22d58691608777e76c2edf7f2f937a2d3",
+      "signed_at": "2026-12-02T08:06:46.615796+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/slides/slide-07.jpg",
+      "original_sha256": "e8ed1f87224f51920466055fe7471cf65a05e2d92c1c2091b7f023992b2de86c",
+      "signed_sha256": "83a1ef976497d5de0322ced2936277c213d3132996599550c9ee141dab689651",
+      "signed_at": "2026-12-02T08:06:46.724155+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/teach-peace/slides/slide-08.jpg",
+      "original_sha256": "bc97192bae025de67d99fee00e5299aa92dbb71318365f357cbae77b2dc50622",
+      "signed_sha256": "e6d25821c4abea5cb8c0ba5e8c1d68e0dae79433b436ac966c36eb04505a3f5f",
+      "signed_at": "2026-12-02T08:06:46.832280+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/cover-thumb.jpg",
+      "mode": "derived-thumbnail",
+      "source": "docs/decks/assets/the-poet/cover.jpg",
+      "source_sha256": "723c25b94d3e080f58b9546c4f2dd7bec161cc58f40a66e09554675ae49ecec5",
+      "signed_sha256": "e074e6384efeb2071869da52deea7fc03eea092af60f58057233ed62f3996436",
+      "signed_at": "2026-12-02T08:07:06.864495+00:00"
+    },
+    {
+      "path": "docs/decks/assets/the-poet/cover.jpg",
+      "original_sha256": "cbc8443d8758bb2227ca1c4acdb36889bb9fe9cf2a11300384c3e5cd30a050be",
+      "signed_sha256": "723c25b94d3e080f58b9546c4f2dd7bec161cc58f40a66e09554675ae49ecec5",
+      "signed_at": "2026-12-02T08:06:41.806070+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 589,
+        "y": 623,
+        "width": 102,
+        "height": 72
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/slides/slide-01.jpg",
+      "original_sha256": "4c9350c733c464696d097f9a06ff16bd937c17ce497edb57ae675ee7e5a69082",
+      "signed_sha256": "afe7fc98ad05ffddf58222a0259a0fbbcee26a1446fea8c4d7a73179997bcd51",
+      "signed_at": "2026-12-02T08:06:46.940571+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/slides/slide-02.jpg",
+      "original_sha256": "7db2ab20360095c75893ac5ca0b52ca2e2164201382b999ae01854b0c6dfc950",
+      "signed_sha256": "6a1ce82161ff8deccf23e2a3babb9b4acd45713547530d0b2328c4fc04c60ffe",
+      "signed_at": "2026-12-02T08:06:47.044202+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/slides/slide-03.jpg",
+      "original_sha256": "ca37acb212cbd16d1ab80b75c2bd369184646361c812f91c2e9e418b85f3e3c2",
+      "signed_sha256": "686f9b4a4c1005efdcdc064e575db49df529b3f67849cfbf6adca879b553ee10",
+      "signed_at": "2026-12-02T08:06:47.149902+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/slides/slide-04.jpg",
+      "original_sha256": "584aa74b9b49a660a8e1c3165bf16b8b3a64ab10063055f069c40941d2604749",
+      "signed_sha256": "8128617059d6c780c89e5b6f201eebba55e39925c9938e02c05bff31a1d9a5db",
+      "signed_at": "2026-12-02T08:06:47.251192+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/slides/slide-05.jpg",
+      "original_sha256": "0f71539bac19b051898581a0c1b49f1831decbfd94a9f69e50b39f3d78b3b915",
+      "signed_sha256": "83a6d51f156c95f738c750a74f98c56216f2c0aa5ec1f1cbbb2667fdc7c1abe1",
+      "signed_at": "2026-12-02T08:06:47.354415+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/slides/slide-06.jpg",
+      "original_sha256": "ca0c8b16026c2fc1527bf4d00501bedefa431780686eabd675cd0f8540e83806",
+      "signed_sha256": "479c0b1b40c978e9634b843d7d640633f86aa99c1b990c44e0008d7a4a45310b",
+      "signed_at": "2026-12-02T08:06:47.457073+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/slides/slide-07.jpg",
+      "original_sha256": "a9350a955f83f3edc57adcf23ff9a0980cddf045b8ad17c68bb4b7fba190811e",
+      "signed_sha256": "d02f6a1e5ad6ec4ef57419742a51177d00b61d484c26b7c1cc5d29109177a0f7",
+      "signed_at": "2026-12-02T08:06:47.563844+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/slides/slide-08.jpg",
+      "original_sha256": "a7d9bed00e91c5e137d5f68e887999d29588940e3cb1aac09e518b4a392075eb",
+      "signed_sha256": "52491614cd44ad915c4b600928d9965c72ab16e19a4d50a5c6166a14a7814f2a",
+      "signed_at": "2026-12-02T08:06:47.666748+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "black",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/decks/assets/the-poet/slides/slide-09.jpg",
+      "original_sha256": "25021970d4b77e15e3376b6a54341c483eaf39fdb1c6236cc3edb8911f483ecd",
+      "signed_sha256": "ecbb385d8439fd233106f8147d00afba21fc41ff1bcb0eb0d6d69ed90577a4a8",
+      "signed_at": "2026-12-02T08:06:47.772372+00:00",
+      "mode": "visible",
+      "position": "bottom-center",
+      "variant": "white",
+      "placed": {
+        "x": 595,
+        "y": 632,
+        "width": 89,
+        "height": 63
+      }
+    },
+    {
+      "path": "docs/tributes/ljhr-bill-reed/LJHR_Bill_Reed_Tribute_Card_1.png",
+      "original_sha256": "b47b8951debba2c8bea70a3c461a4fa4b9894e9d16e9f18326a3d40188b4771e",
+      "signed_sha256": "391f90bdfb513764413032b4e677da8f4260f834626421867a510265fc73bea3",
+      "signed_at": "2026-12-02T08:06:48.184996+00:00",
+      "mode": "watermark",
+      "position": "center at 0.68 height",
+      "variant": "black",
+      "opacity": 0.08,
+      "placed": {
+        "x": 383,
+        "y": 979,
+        "width": 241,
+        "height": 169
+      }
+    },
+    {
+      "path": "docs/tributes/ljhr-bill-reed/LJHR_Bill_Reed_Tribute_Cards.png",
+      "original_sha256": "a6b01066aec78f98e90b7408ec12f6ea486274ccd56efcab861fc9c4a5907c90",
+      "signed_sha256": "026f91b1cf115e58baf149012f5e5a79a5863e7c57f96ac2e27ccb5baee46d3e",
+      "signed_at": "2026-12-02T08:06:49.774152+00:00",
+      "mode": "watermark",
+      "position": "center at 0.68 height",
+      "variant": "black",
+      "opacity": 0.08,
+      "placed": {
+        "x": 930,
+        "y": 2154,
+        "width": 587,
+        "height": 412
+      }
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Card_1.png",
+      "original_sha256": "15b5247881552a9a6191b5601288d185caf93844a044d59bd5eb883c8ed83954",
+      "signed_sha256": "e823e982cbc0f8ff651f2dd484b5e975e61a5216642d66f903089e0a92e32f69",
+      "signed_at": "2026-12-02T08:06:50.287392+00:00",
+      "mode": "watermark",
+      "position": "center at 0.68 height",
+      "variant": "black",
+      "opacity": 0.08,
+      "placed": {
+        "x": 399,
+        "y": 1020,
+        "width": 252,
+        "height": 177
+      }
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Card_2.png",
+      "original_sha256": "1cacfb8469bdb60155ef73f13f7ca8843a761fc4620798107a8e3a584b805498",
+      "signed_sha256": "cee4f70e7c471638990651eadb9601dd00dd0c4747080eba268faeea8273f380",
+      "signed_at": "2026-12-02T08:06:50.818719+00:00",
+      "mode": "watermark",
+      "position": "center at 0.68 height",
+      "variant": "black",
+      "opacity": 0.08,
+      "placed": {
+        "x": 399,
+        "y": 1020,
+        "width": 252,
+        "height": 177
+      }
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Card_3.png",
+      "original_sha256": "7e7326d26417a4ddf8c35c05bd27d786e6ded8c7f63466d1d0558f7e9720c769",
+      "signed_sha256": "13bc524222b45512fbe537cfdc30c5529eb9f4cc4c309ea94120359b7eae1292",
+      "signed_at": "2026-12-02T08:06:51.335034+00:00",
+      "mode": "watermark",
+      "position": "center at 0.68 height",
+      "variant": "black",
+      "opacity": 0.08,
+      "placed": {
+        "x": 399,
+        "y": 1020,
+        "width": 252,
+        "height": 177
+      }
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Card_4.png",
+      "original_sha256": "4c73195a71b0642fe2880fb7f6f1e6c03f75ef30684bf22aceb109801fced816",
+      "signed_sha256": "4608fbfca675e2cf5af32ab9f800c249fbfd99d0545a51c03ee5ad57225018b0",
+      "signed_at": "2026-12-02T08:06:51.963355+00:00",
+      "mode": "watermark",
+      "position": "center at 0.68 height",
+      "variant": "black",
+      "opacity": 0.08,
+      "placed": {
+        "x": 399,
+        "y": 1020,
+        "width": 252,
+        "height": 177
+      }
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Tribute_Cards.png",
+      "original_sha256": "5c34b6bd0141861871fbfaeda6ca47f95de4fe67be3653083107cce206b65ef5",
+      "signed_sha256": "889d7a671ea9992213ffb28339f08cb191f0a980e8a17a890b02edff044dc553",
+      "signed_at": "2026-12-02T08:06:53.206232+00:00",
+      "mode": "watermark",
+      "position": "center at 0.68 height",
+      "variant": "black",
+      "opacity": 0.08,
+      "placed": {
+        "x": 646,
+        "y": 1496,
+        "width": 408,
+        "height": 287
+      }
+    },
+    {
+      "path": "docs/tributes/tattoo-icons/Tattoo_Icons_Tribute_Poster.png",
+      "original_sha256": "8854bc2168befa33e7def038cd6e42cc4431f2a2b61f8f229bd599f84bef75c5",
+      "signed_sha256": "624f34eca039a548d2c52a384140d4be6416a064d50ef1e5239373ebeeb6fa62",
+      "signed_at": "2026-12-02T08:07:06.697274+00:00",
+      "mode": "watermark",
+      "position": "center at 0.68 height",
+      "variant": "black",
+      "opacity": 0.08,
+      "placed": {
+        "x": 1206,
+        "y": 3053,
+        "width": 761,
+        "height": 535
+      }
+    },
+    {
+      "path": "figures/Gamma-Relaxing-Toward-the-Core.png",
+      "original_sha256": "1e0d7b2e753fec3386307e50969e798b55bc664d586484897134c41689051795",
+      "signed_sha256": "df990ed8da4420905443452f023aae803436acde225dc1633c6f642d1070a98d",
+      "signed_at": "2026-12-02T08:06:25.634819+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1626,
+        "y": 982,
+        "width": 135,
+        "height": 95
+      }
+    },
+    {
+      "path": "figures/Hubble-Closure-vs-DESI.png",
+      "original_sha256": "f30936e3a79200ce6877d85897bc5edcdb7bc53100ae75519ceb24d54bd8602e",
+      "signed_sha256": "d8482a45bbf7e028f2083235ba5744f2387f34ec5bef4aa73066fdfe5d73868c",
+      "signed_at": "2026-12-02T08:06:25.922556+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1084,
+        "y": 661,
+        "width": 90,
+        "height": 63
+      }
+    },
+    {
+      "path": "figures/Jigger-Scale.png",
+      "original_sha256": "f7f90bf0a2828f7c9749b67c1a6fb1d37f0f6bf5b664ea26dbf9979bcefe199a",
+      "signed_sha256": "947ed9dcbe89053c0483ee8effdf72503af259355b5a58a85bbeccad3e873306",
+      "signed_at": "2026-12-02T08:06:27.091143+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1857,
+        "y": 2082,
+        "width": 156,
+        "height": 110
+      }
+    },
+    {
+      "path": "figures/Nash-Six-Level-1-Self.png",
+      "original_sha256": "d58173c97f30c6c832fd565d6980bf61ccab84f8f7921ef9e31b76e251224c4c",
+      "signed_sha256": "569de307c20afcdaba2c79d4c0216ad6b299da0532c4ab4c327eeec3abbb0e15",
+      "signed_at": "2026-12-02T08:06:27.453369+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1271,
+        "y": 602,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/Nash-Six-Level-2-Group.png",
+      "original_sha256": "cbc903c8644d262e6ecee9e5292d60defa8a0983a11ea1320f5a82a7b924f893",
+      "signed_sha256": "b5499e762accaf1d6bc0620e815fb9e2712aeba9c30b43a5626cf79201c5d7fe",
+      "signed_at": "2026-12-02T08:06:27.806322+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1271,
+        "y": 602,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/Nash-Six-Level-3-Society.png",
+      "original_sha256": "252439f79c7946d2a77aeab01546e78e184ca85599135c6d76e8da9a87bc9f6d",
+      "signed_sha256": "1d4a9490f3aecb5ca8dfcb33e752711b62d5e10d3b59b972b6fab6a99e880ac7",
+      "signed_at": "2026-12-02T08:06:28.176625+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1271,
+        "y": 602,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/Nash-Six-Level-4-Earth.png",
+      "original_sha256": "04f1eb02bddc3a07082d1469ff14f55a92632fe3386ad25eb20b4d5c2fd0e619",
+      "signed_sha256": "6f6811f7f4933adf339cfd72971d349cc3e9ac9d07610bb23e4357705cc5048c",
+      "signed_at": "2026-12-02T08:06:28.533540+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1271,
+        "y": 602,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/Nash-Six-Level-5-Uniquea.png",
+      "original_sha256": "8ba436545471973881a4d89b6ff345a7247acb27cb1acdff666e14f655c357ca",
+      "signed_sha256": "91f9f24c905d7d2ae2cbfafff3d7562dacf7e6efe9335116a7ca48815b0424c4",
+      "signed_at": "2026-12-02T08:06:28.904385+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1271,
+        "y": 602,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/Nash-Six-Level-6-God.png",
+      "original_sha256": "18999f6e18584bb0ae44b53f4a3d1a0fa9eab94e497286e1da4c9217ef9c0030",
+      "signed_sha256": "712a6736f6048652a849ff31eb3fa46d46eb415474b32d0408b5e575b3aaf7a0",
+      "signed_at": "2026-12-02T08:06:29.252188+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1271,
+        "y": 602,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/On-Ancient-Text.png",
+      "original_sha256": "4f309ca1f04528761f7a6f03cfc76b3699dff8af902b5d0da1014101475327b4",
+      "signed_sha256": "e8b0ffefbc6ba0a87adf322d486cb29b1426117b3b177a09ff71cfab9476493d",
+      "signed_at": "2026-12-02T08:06:29.729033+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1432,
+        "y": 995,
+        "width": 119,
+        "height": 84
+      }
+    },
+    {
+      "path": "figures/Phantom-Circle-Tightened.png",
+      "original_sha256": "1ce6885f30c00ca32ccbe90d848398d85802f3d38a554b36375a658cde26d762",
+      "signed_sha256": "9263e0b2f20edd95862152071812d7b196fae384f3a7734f50820d376836250e",
+      "signed_at": "2026-12-02T08:06:30.437699+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 2174,
+        "y": 1148,
+        "width": 180,
+        "height": 126
+      }
+    },
+    {
+      "path": "figures/Phantom-Code-11-13-2026.png",
+      "original_sha256": "31435c85ce3c252c0c05aaf642b5baac7d1a97306be63c300617bd0593afd3be",
+      "signed_sha256": "fa517f5d5904c066ff35214a8c54e9884a57d052c03fd57237189e5a9cfa0353",
+      "signed_at": "2026-12-02T08:06:31.133803+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1416,
+        "y": 1903,
+        "width": 119,
+        "height": 84
+      }
+    },
+    {
+      "path": "figures/StudyGuide-6-and-9.png",
+      "original_sha256": "64d640c79caea08f19e7fad68974cbc161a33db24a3437cdeff6f5592feb673c",
+      "signed_sha256": "cb9cce0a384538538e937770c9cd87167ce083b9718e92d22c1bdc21c9111abc",
+      "signed_at": "2026-12-02T08:06:31.574985+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1260,
+        "y": 891,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/StudyGuide-Road-to-One-Theory.png",
+      "original_sha256": "99dd896c2b7b727c57dad49d2a8d56ee53ca4e527511da66b1080f1640ac20f3",
+      "signed_sha256": "c4b5c82b19356ff6ab13ceac0ac8f7c3ebd90d3c6e59bab378335deb2c56f1e4",
+      "signed_at": "2026-12-02T08:06:32.063210+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1260,
+        "y": 891,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/StudyGuide-Temperature-History.png",
+      "original_sha256": "abd7fa63454ed3f9babd8bee9a7c2a178f574f809eafa27e413e6ce1225c6a13",
+      "signed_sha256": "4451cea7a5d59784b329ed83b285d53cd4093be1d8a4dd275b8cf128eb787c12",
+      "signed_at": "2026-12-02T08:06:32.621904+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1628,
+        "y": 948,
+        "width": 135,
+        "height": 95
+      }
+    },
+    {
+      "path": "figures/The-Tablet.png",
+      "original_sha256": "8a693aafe8280879cff022e448c2156464afe011397a9b13c749e1d3f1ce2f54",
+      "signed_sha256": "2e6e9687ae718f9a23a0466eb51a2e020d452a95d69be37df087f8df1956a353",
+      "signed_at": "2026-12-02T08:06:33.157524+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1416,
+        "y": 1749,
+        "width": 119,
+        "height": 84
+      }
+    },
+    {
+      "path": "figures/UFO-Filing-System-Card.png",
+      "original_sha256": "74fc7843963c98255f1040f5ef0c4b81cc8372a365206d24f29b216fcb6bbe78",
+      "signed_sha256": "e2895c9370b368b0f748bc298cf545c3dc6ea3c3f65b4b8b6a5cf26a040698c2",
+      "signed_at": "2026-12-02T08:06:33.898703+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1274,
+        "y": 1712,
+        "width": 107,
+        "height": 75
+      }
+    },
+    {
+      "path": "figures/Universal-Scale-corrected.png",
+      "original_sha256": "dd4830b700c8670dfdabab38f537a1575631999ed54dfdd8ed6c52266fc7dd44",
+      "signed_sha256": "5f4e38d30de7ef8bd77ac84aeb12ba5f530c9201ebced5c13a090679037723aa",
+      "signed_at": "2026-12-02T08:06:40.094316+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1246,
+        "y": 1437,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/Universal-Scale-white.png",
+      "original_sha256": "4234969d47f5550a4efbc984ff8532d634dbc7053d453130951198ac8bc89118",
+      "signed_sha256": "80946a2cc2eee01e7b47039497cb1d5544d6913cf71cb475b351b2677d8e027d",
+      "signed_at": "2026-12-02T08:06:40.686073+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1246,
+        "y": 1437,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "figures/kappa-God-F_tap-corrected.png",
+      "original_sha256": "4e6320c374916570995f5c4cb080ee242540d999459a81d1671b92dd4c788a29",
+      "signed_sha256": "12563ff97c3d4c6994cea3af87149e009e03d0f7d4af617382d608f4c2b008d8",
+      "signed_at": "2026-12-02T08:06:41.121867+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1822,
+        "y": 687,
+        "width": 150,
+        "height": 105
+      }
+    }
+  ],
+  "updated": "2026-12-02T08:07:06.864559+00:00"
+}

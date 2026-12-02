@@ -130,13 +130,14 @@ L.J. Walle and Miss Carol are named on the owner’s list. No public tattoo reco
 | File | What it is |
 |---|---|
 | `index.html` | The public tribute page |
-| `Tattoo_Icons_Tribute_Poster.pdf` | One A2 page, 420 × 594 mm, print poster |
-| `Tattoo_Icons_Tribute_Poster.png` | Poster preview, 3174 × 4490 px |
-| `Tattoo_Icons_Tribute_Cards.pdf` | One Letter page, four cards, print-and-cut |
-| `Tattoo_Icons_Tribute_Cards.png` | Letter sheet preview, 1700 × 2200 px |
-| `Tattoo_Icons_Card_1.pdf` … `_4.pdf` | Four single 3.5 × 5 inch cards |
-| `Tattoo_Icons_Card_1.png` … `_4.png` | Four single-card previews, 1050 × 1500 px |
-| `Tattoo_Icons_Tribute_2026-12-01.zip` | Complete package: posters, cards, previews, sources, README, and QR |
+| `Tattoo_Icons_Tribute_Poster.pdf` | One A2 page, 420 × 594 mm, print poster, signed |
+| `Tattoo_Icons_Tribute_Poster.png` | Poster preview, 3174 × 4490 px, signed |
+| `Tattoo_Icons_Tribute_Cards.pdf` | One Letter page, four cards, print-and-cut, signed |
+| `Tattoo_Icons_Tribute_Cards.png` | Letter sheet preview, 1700 × 2200 px, signed |
+| `Tattoo_Icons_Card_1.pdf` … `_4.pdf` | Four single 3.5 × 5 inch cards, signed |
+| `Tattoo_Icons_Card_1.png` … `_4.png` | Four single-card previews, 1050 × 1500 px, signed |
+| `Tattoo_Icons_Tribute_2026-12-02.zip` | Complete package: posters, cards, previews, sources, README, and QR |
+| `Tattoo_Icons_Tribute_2026-12-02.zip.sha256` | SHA-256 checksum for the ZIP package |
 | `Tattoo_Icons_Tribute_Poster.html` | Poster source |
 | `Tattoo_Icons_Tribute_Cards.html` | Card sheet source |
 | `build_cards.py` | Rebuilds the card PDFs and PNGs with Playwright and Chromium |
@@ -146,14 +147,15 @@ L.J. Walle and Miss Carol are named on the owner’s list. No public tattoo reco
 
 | Check | Result |
 |---|---|
-| Poster PDF | 1 page, 1191.12 × 1684.08 pt (A2, 420 × 594 mm) |
+| Poster PDF | 1 page, 1191.24 × 1684.08 pt (A2, 420 × 594 mm) |
 | Card sheet PDF | 1 page, 612 × 792 pt (Letter) |
 | Single-card PDFs | 1 page each, 252 × 360 pt (3.5 × 5 in) |
 | QR from poster PNG | Decodes to `https://github.com/phantomovanish/Uniquea` |
 | QR from poster PDF at 150 dpi | Decodes to `https://github.com/phantomovanish/Uniquea` |
 | QR from card sheet PDF at 150 dpi | Decodes to `https://github.com/phantomovanish/Uniquea` |
 | QR from card 4 PDF at 200 dpi | Decodes to `https://github.com/phantomovanish/Uniquea` |
-| ZIP package | Complete download: posters, cards, previews, sources, README, and QR |
+| Owner signature | Handwritten mark on the poster, card sheet, and four single-card PNGs (8% watermark); the public page footer carries the signature block |
+| ZIP package | 19 files, signed; SHA-256 recorded in `Tattoo_Icons_Tribute_2026-12-02.zip.sha256` |
 | Public repository API | `private: false`, `visibility: public` |
 | Endorsement | Independent tribute; the artists and shops are credited, not claimed |
 
