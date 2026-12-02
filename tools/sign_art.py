@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Apply the owner's handwritten signature to the owner's own art.
 
-Scope is deliberately explicit: research figures, the six deck illustration
-sets (cover + slides), and the LJHR / Tattoo Icons tribute art. QR images,
-photographs, remote badges, and art belonging to other artists are excluded.
+Scope is deliberately explicit: research figures, gallery posters and charts,
+the six deck illustration sets (cover + slides), and the LJHR / Tattoo Icons
+tribute art. QR images, photographs, remote badges, and art belonging to other
+artists are excluded.
 
 Originals are copied once to a workspace backup outside the repository.
 A public manifest records the original and signed SHA-256 for every file.
@@ -28,6 +29,15 @@ BACKUP = Path("/home/ubuntu/uniquea_workspace/signature_backup_2026-12-02")
 
 # The owner's research figures.
 FIGURES = sorted((ROOT / "figures").glob("*.png"))
+
+# Gallery posters and charts made for this repository. Photographs and
+# screenshots in the gallery are deliberately excluded.
+GALLERY_ART = [
+    ROOT / "gallery/images/happy_fulcrum_unified_field.png",
+    ROOT / "gallery/images/phantom_code_planck_1500_ladder.png",
+    ROOT / "gallery/images/pi_digit_by_digit.png",
+    ROOT / "gallery/images/universal_scale_poster.png",
+]
 
 # The six deck illustration sets. Every illustration is AI-generated for the
 # owner's decks; see docs/decks/index.html for the provenance note.
@@ -198,6 +208,8 @@ def main() -> None:
 
     targets: list[tuple[Path, str, dict]] = []
     for path in FIGURES:
+        targets.append((path, "visible", {"position": "bottom-right", "width_ratio": 0.075, "min_width": 56, "max_width": 220}))
+    for path in GALLERY_ART:
         targets.append((path, "visible", {"position": "bottom-right", "width_ratio": 0.075, "min_width": 56, "max_width": 220}))
     for path in DECK_COVERS:
         targets.append((path, "visible", {"position": "bottom-center", "width_ratio": 0.08, "min_width": 56, "max_width": 180}))

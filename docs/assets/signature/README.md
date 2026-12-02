@@ -21,6 +21,7 @@ This folder carries the owner’s handwritten signature as a transparent image. 
 The signature goes on the owner’s own art:
 
 - the research figures in `figures/`;
+- the owner-made gallery posters and charts in `gallery/images/` (the hand-math photographs, whiteboard photographs, and code screenshot are excluded);
 - the six deck covers, cover thumbnails, and slide images in `docs/decks/assets/`;
 - the six deck PDFs;
 - the LJHR and Tattoo Icons tribute PNGs and PDFs;
@@ -31,7 +32,7 @@ The signature is **not** applied to photographs, QR codes, remote badges, third-
 ## How it is applied
 
 - `tools/make_signature_assets.py` builds the transparent signature images from the handwritten source.
-- `tools/sign_art.py` places a visible mark at the bottom-right of the research figures, at the bottom-center of the deck art, and a soft 8% watermark on the tribute art. It chooses black or white from the local background and writes `signed_manifest.json`.
+- `tools/sign_art.py` places a visible mark at the bottom-right of the research figures and gallery posters/charts, at the bottom-center of the deck art, and a soft 8% watermark on the tribute art. It chooses black or white from the local background and writes `signed_manifest.json`.
 - `tools/sign_pdfs.py` rebuilds the deck PDFs from the signed slides and stamps the tribute PDFs with the same 8% watermark. It writes `signed_pdfs_manifest.json`.
 
 ## Verification

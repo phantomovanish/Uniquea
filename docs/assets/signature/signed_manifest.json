@@ -1423,7 +1423,67 @@
         "width": 150,
         "height": 105
       }
+    },
+    {
+      "path": "gallery/images/happy_fulcrum_unified_field.png",
+      "original_sha256": "b5a9c42da6613c80c290cbcf9e78d6f5bc8e550b38111722a4cc9216d8dd97b7",
+      "signed_sha256": "2f327d74b7732e440dbbd8060db5f546dd957aac0322a3ffb092d4032272c7e9",
+      "signed_at": "2026-12-02T08:19:18.436024+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1386,
+        "y": 908,
+        "width": 115,
+        "height": 81
+      }
+    },
+    {
+      "path": "gallery/images/phantom_code_planck_1500_ladder.png",
+      "original_sha256": "bd8096ce0a3399452ff6e875fc09d3554e3d8a3f8c6325bd9b3566c44f4a9b28",
+      "signed_sha256": "efadd6963d3a1aa82ddf78a952a281889db1c2ba635a1784b2e640d2fc7e61ef",
+      "signed_at": "2026-12-02T08:19:19.759708+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1246,
+        "y": 4277,
+        "width": 105,
+        "height": 74
+      }
+    },
+    {
+      "path": "gallery/images/pi_digit_by_digit.png",
+      "original_sha256": "bb210decdf42ee17d1d9e04fb27362027338ed553022772d913aa14ec2ff5c9a",
+      "signed_sha256": "9d02666dadb11ae4748a692ad48b0b94edbba99b510c80d1e012a761087dcbee",
+      "signed_at": "2026-12-02T08:19:20.097478+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "black",
+      "placed": {
+        "x": 1395,
+        "y": 769,
+        "width": 115,
+        "height": 81
+      }
+    },
+    {
+      "path": "gallery/images/universal_scale_poster.png",
+      "original_sha256": "48c33ef9b7298f32a70bd0dc4c9b1eea4376c71f949e07bf3a29a5040983a9a4",
+      "signed_sha256": "1a8599cf1326a3e4f1e981c76a4cab00025e255db1d9c1d129d982b207ccfa3d",
+      "signed_at": "2026-12-02T08:19:25.738794+00:00",
+      "mode": "visible",
+      "position": "bottom-right",
+      "variant": "white",
+      "placed": {
+        "x": 1023,
+        "y": 1269,
+        "width": 86,
+        "height": 60
+      }
     }
   ],
-  "updated": "2026-12-02T08:07:06.864559+00:00"
+  "updated": "2026-12-02T08:19:25.760124+00:00"
 }
