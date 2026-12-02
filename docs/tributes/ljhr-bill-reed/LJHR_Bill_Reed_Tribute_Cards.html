@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LJHR Tribute Cards — Bill Reed</title>
+<style>
+  @page { size: Letter; margin: 0; }
+  :root {
+    --ink: #1f2a2e;
+    --teal: #0b4f5c;
+    --gold: #b08a3e;
+    --paper: #fbf7ec;
+    --muted: #6b6255;
+    --line: #d8cbb4;
+    --wash: #f2ead8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #e9e1d2; }
+  body { font-family: "DejaVu Serif", Georgia, serif; color: var(--ink); }
+  .sheet {
+    width: 8.5in; height: 11in; padding: 0.25in;
+    display: grid; grid-template-columns: 3.5in 3.5in;
+    grid-template-rows: 5in 5in; gap: 0.25in 0.5in;
+    background: #e9e1d2;
+  }
+  .card {
+    width: 3.5in; height: 5in; background: var(--paper);
+    border: 1px dashed #b9a98a; position: relative; overflow: hidden;
+  }
+  .card-inner {
+    position: absolute; inset: 0.08in;
+    border: 0.75pt solid var(--teal);
+    padding: 0.14in 0.16in 0.12in;
+    display: flex; flex-direction: column;
+  }
+  .topline {
+    display: flex; justify-content: space-between;
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 5.8pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--teal);
+  }
+  .rule { height: 0.6pt; background: var(--gold); margin: 0.06in 0 0.08in; }
+  h1 {
+    font-size: 23pt; line-height: 0.95; color: var(--teal);
+    font-weight: normal; letter-spacing: -0.01em; margin: 0 0 0.04in;
+  }
+  h1.small-title { font-size: 18.5pt; }
+  .subtitle {
+    font-size: 7.1pt; line-height: 1.25; color: var(--muted);
+    font-style: italic; margin-bottom: 0.08in;
+  }
+  .quote {
+    font-size: 10.4pt; line-height: 1.3; font-style: italic; color: var(--teal);
+    border-left: 1.5pt solid var(--gold); padding-left: 0.08in;
+    margin: 0.07in 0 0.08in;
+  }
+  p { font-size: 8pt; line-height: 1.35; margin: 0 0 0.06in; }
+  .small { font-size: 6.9pt; color: var(--muted); line-height: 1.3; }
+  .label {
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 5.7pt; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--gold); border-top: 0.5pt solid var(--line);
+    padding-top: 0.05in; margin-top: 0.05in;
+  }
+  .spacer { flex: 1; }
+  .footer {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    margin-top: auto; font-size: 6.4pt; line-height: 1.25;
+  }
+  .muted { color: var(--muted); }
+  .qr-wrap { text-align: center; }
+  .qr { width: 0.58in; height: 0.58in; display: block; margin-left: auto; }
+  .qr-label {
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 4.8pt; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--muted); margin-top: 0.02in;
+  }
+  .web { width: 100%; height: 0.92in; margin: 0.01in 0 0.02in; }
+  .breath { margin: 0.10in 0 0.02in; text-align: center; }
+  .breath svg { width: 80%; height: 0.38in; }
+  .breath-caption {
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 5.4pt; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--gold); margin-top: 0.02in;
+  }
+  .formula {
+    font-size: 8.8pt; line-height: 1.45; text-align: center;
+    color: var(--teal); margin: 0.04in 0 0.06in;
+  }
+  .fixx {
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 6.1pt; letter-spacing: 0.06em; text-align: center;
+    color: var(--gold); margin: 0.01in 0 0.04in;
+  }
+  .book {
+    border: 0.75pt solid var(--gold); background: var(--wash);
+    padding: 0.08in 0.06in; margin: 0.07in 0 0.08in; text-align: center;
+  }
+  .book-kicker {
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 5.4pt; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold);
+  }
+  .book-title { font-size: 15pt; color: var(--teal); margin: 0.03in 0 0.01in; }
+  .book-sub { font-size: 7.8pt; font-style: italic; color: var(--muted); }
+  .big-quote {
+    font-size: 11pt; font-style: italic; text-align: center;
+    color: var(--teal); margin: 0.08in 0 0.06in; line-height: 1.3;
+  }
+  .qr-center { text-align: center; margin: 0.07in 0 0.04in; }
+  .qr-center img { width: 1.02in; height: 1.02in; }
+  .qr-caption {
+    font-size: 6.3pt; text-align: center; color: var(--muted);
+    line-height: 1.3;
+  }
+  .love {
+    font-size: 7.3pt; font-style: italic; text-align: center;
+    color: var(--teal); line-height: 1.3; margin: 0.07in 0 0.03in;
+  }
+  .owner-note {
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 5.1pt; letter-spacing: 0.08em; text-transform: uppercase;
+    text-align: center; color: var(--gold); line-height: 1.4; margin-top: 0.03in;
+  }
+  .footer-note {
+    font-size: 6.1pt; text-align: center; color: var(--muted);
+    line-height: 1.3; margin-top: auto;
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <!-- Card 1: The Tribute -->
+  <div class="card">
+    <div class="card-inner">
+      <div class="topline"><span>LJHR Tribute Card</span><span>No. 1</span></div>
+      <div class="rule"></div>
+      <h1>Bill Reed</h1>
+      <div class="subtitle">William Henry Reed II, MD<br>Founder, La Jolla Hair Restoration Medical Center</div>
+      <div class="quote">“Without Bill Reed, el-Bandito Stevo would not be alive today.”</div>
+      <p>Bill took a brilliant concept, created LJHR, and applied his talent to two practices: emergency medicine and hair restoration.</p>
+      <p class="small">Born at 210 Coast Blvd, La Jolla 92037, in 1994. In Phantom’s image, the spin-2 boson began to flow.</p>
+      <div class="breath">
+        <svg viewBox="0 0 220 40" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 22 C 24 4, 44 4, 66 22 S 108 40, 130 22 S 172 4, 218 22"
+                fill="none" stroke="#b08a3e" stroke-width="1.1" stroke-linecap="round"/>
+        </svg>
+        <div class="breath-caption">LJHR · 1994 · La Jolla</div>
+      </div>
+      <div class="spacer"></div>
+      <div class="footer">
+        <div>A tribute from<br><strong>Stephen M. Griffin</strong><br><span class="muted">Phantom O’Vanish · Project: UFO Uniquea</span></div>
+        <div class="qr-wrap"><img class="qr" src="Uniquea_Public_Archive_QR_clean.png" alt="QR to the public Uniquea archive"><div class="qr-label">Public archive</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2: The Bill Reed Formula -->
+  <div class="card">
+    <div class="card-inner">
+      <div class="topline"><span>The Bill Reed Formula</span><span>No. 2</span></div>
+      <div class="rule"></div>
+      <h1 class="small-title">The Bill Reed Formula</h1>
+      <div class="subtitle">To Spiritual Realization · 1994</div>
+      <svg class="web" viewBox="0 0 240 120" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="120" cy="60" rx="108" ry="52" fill="none" stroke="#d8cbb4" stroke-width="0.8" stroke-dasharray="3 3"/>
+        <line x1="62" y1="24" x2="178" y2="24" stroke="#b08a3e" stroke-width="1.2"/>
+        <line x1="62" y1="24" x2="120" y2="60" stroke="#b08a3e" stroke-width="1.2"/>
+        <line x1="178" y1="24" x2="120" y2="60" stroke="#b08a3e" stroke-width="1.2"/>
+        <line x1="120" y1="60" x2="72" y2="98" stroke="#b08a3e" stroke-width="1.2"/>
+        <line x1="120" y1="60" x2="168" y2="98" stroke="#b08a3e" stroke-width="1.2"/>
+        <line x1="72" y1="98" x2="168" y2="98" stroke="#b08a3e" stroke-width="1.2"/>
+        <g font-family="DejaVu Sans, Arial, sans-serif" font-size="7.2" fill="#0b4f5c" text-anchor="middle">
+          <circle cx="62" cy="24" r="14" fill="#fbf7ec" stroke="#0b4f5c" stroke-width="0.9"/>
+          <text x="62" y="26.5" font-size="6.8">Father</text>
+          <circle cx="178" cy="24" r="14" fill="#fbf7ec" stroke="#0b4f5c" stroke-width="0.9"/>
+          <text x="178" y="26.5" font-size="6.8">Mother</text>
+          <circle cx="120" cy="60" r="16" fill="#0b4f5c" stroke="#0b4f5c" stroke-width="0.9"/>
+          <text x="120" y="62.5" fill="#fbf7ec">Kids</text>
+          <circle cx="72" cy="98" r="16" fill="#fbf7ec" stroke="#0b4f5c" stroke-width="0.9"/>
+          <text x="72" y="100.5" font-size="6.6">Brother</text>
+          <circle cx="168" cy="98" r="16" fill="#fbf7ec" stroke="#0b4f5c" stroke-width="0.9"/>
+          <text x="168" y="100.5" font-size="6.6">Sister</text>
+        </g>
+        <text x="120" y="116" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="5.8" fill="#b08a3e" letter-spacing="1.2">ALL CONNECTED</text>
+      </svg>
+      <div class="formula">Father + Mother → Children<br>Brother ↔ Brother ↔ Sister ↔ Sister<br><strong>All connected.</strong></div>
+      <p>One way or another, all things are connected. Father and mother lead to kids; brother to brother, sister to sister.</p>
+      <div class="fixx">1983 · The Fixx · “One Thing Leads to Another”</div>
+      <p class="small">Born at 210 Coast Blvd, La Jolla 92037, in 1994. The spin-2 boson began to flow — Phantom’s image.</p>
+      <div class="label">HAT: Owner’s account · Provenance · Metaphor</div>
+    </div>
+  </div>
+
+  <!-- Card 3: Read This List -->
+  <div class="card">
+    <div class="card-inner">
+      <div class="topline"><span>Read This List</span><span>No. 3</span></div>
+      <div class="rule"></div>
+      <h1 class="small-title">Read This List</h1>
+      <div class="subtitle">Bill Reed’s LJHR reading list</div>
+      <div class="book">
+        <div class="book-kicker">Included on the list</div>
+        <div class="book-title">Sri Aurobindo</div>
+        <div class="book-sub">The Life Divine</div>
+      </div>
+      <p>Spirit folded into matter, unfolding through evolution.</p>
+      <p>Aurobindo appeared on the list two ways: <strong>the man</strong>, and eventually <strong>Aurobindo Pharma</strong>, the pharmaceutical company. One thing leads to another.</p>
+      <p class="small">Aurobindo Pharma Limited, Hyderabad. The echo is a personal observation.</p>
+      <div class="label">HAT: Reading list · Personal observation</div>
+      <div class="spacer"></div>
+      <div class="breath-caption" style="text-align:center">Read · Test · Pass it on</div>
+      <div class="footer-note">LJHR · La Jolla Hair Restoration<br>This card keeps one name from the list alive.</div>
+    </div>
+  </div>
+
+  <!-- Card 4: The Cover / Public Archive -->
+  <div class="card">
+    <div class="card-inner">
+      <div class="topline"><span>LJHR Tribute Card</span><span>No. 4</span></div>
+      <div class="rule"></div>
+      <h1 class="small-title">LJHR</h1>
+      <div class="subtitle">La Jolla Hair Restoration<br>A tribute card series</div>
+      <p style="text-align:center">Bill Reed’s formula, his reading list, and the people he connected.</p>
+      <div class="big-quote">“One way or another, all things are connected.”</div>
+      <div class="qr-center"><img src="Uniquea_Public_Archive_QR_clean.png" alt="QR to the public Uniquea archive"></div>
+      <div class="qr-caption">The QR opens the public Uniquea archive.<br>github.com/phantomovanish/Uniquea</div>
+      <div class="love">Love extended for the sake of another is empathy in action, intelligence and compassion in search of solutions.<br><strong>Happy Medicine = Happy Math.</strong></div>
+      <div class="owner-note">MIND · BODY · SOUL · 5 = FULCRUM<br>Tis written in urban philosophy; GitHub no less.</div>
+      <div class="spacer"></div>
+      <div class="footer-note">Stephen M. Griffin (Phantom O’Vanish)<br>Project: UFO Uniquea</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

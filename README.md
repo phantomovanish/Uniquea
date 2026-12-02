@@ -30,12 +30,16 @@ assistant and ask your own questions.
 **[One page, Letter](docs/link-package/archive/Uniquea_Public_Archive_QR_Card.pdf)**: the QR opens this repository itself, the project's scientific home. Print it or attach it to an email. The card lists the master, the tests, the data, the workbooks, the figures, the audit packets, the EPR work, and the Planck 1500 rack and its corrections.
 
 ## Slideshows
-Five public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)**: **Teach Peace** (the Irish Poet, Slash, and the Saturn-ring Wheatons), **The Poet** (Psychobabble Meets Math and Music), **c/10, c/8, and the Gentle Rocker**, **The 81 Fulcrum**, and **The Almost Dimension**. A private family photo essay stays private.
+Six public decks now have web viewers and PDFs in **[docs/decks/](docs/decks/)**: **Teach Peace** (the Irish Poet, Slash, and the Saturn-ring Wheatons), **The Poet** (Psychobabble Meets Math and Music), **c/10, c/8, and the Gentle Rocker**, **The 81 Fulcrum**, **The Almost Dimension**, and **The Growth Rings and the 127 Gate**. A private family photo essay stays private.
+
+## Tributes
+**[LJHR: William Henry Reed II, “Bill Reed”](docs/tributes/ljhr-bill-reed/)** — a four-card tribute to the founder of La Jolla Hair Restoration Medical Center. The cards carry the Bill Reed Formula, the reading list that included Sri Aurobindo, the 1983 Fixx line, and the archive QR. The set is a print-and-cut Letter sheet plus a single 3.5 × 5 inch card. The page labels the formula, the spin-2 boson image, and the family chain as the owner’s account or metaphor; the LJHR facts are sourced. This is an independent tribute, not an official LJHR publication.
 
 ## Contents
 | Folder | What is in it |
 |---|---|
 | `docs/decks/` | Six public slideshows with web viewers and PDFs: Teach Peace, The Poet, the Gentle Rocker, the 81 Fulcrum, the Almost Dimension, and The Growth Rings and the 127 Gate |
+| `docs/tributes/` | Public tributes: the LJHR four-card tribute to William Henry Reed II (“Bill Reed”), with the print-and-cut Letter sheet, the single 3.5 × 5 in card, sources, and HAT labels |
 | `docs/planck-1500/` | **Planck 1500:** the 1500-step rack, the 127 gate, the six zones, and the public collaborative works |
 | `docs/link-package/` | **The public archive card (PDF)** — one page, opens this repository — and the ExCeLLenT contact sheet with the view-only Google copy and the email-only contact code |
 | `EPR-Paradox-Verdict/` | The EPR question, Bell's test and the experimental verdict; print-friendly PDF and figure |
