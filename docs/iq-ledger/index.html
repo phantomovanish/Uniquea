@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Ring-Level Ledger — Uniquea / Project UFO</title>
+  <meta name="description" content="A reproducible IQ-style consistency model: reported scores, ring-to-level progression, the Monopoly 4:1 rule, an opponent-control simulation, a John Nash best-response check, a Samuelson supply-demand check, and the 1500-ladder extension.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Ring-Level Ledger — Uniquea / Project UFO">
+  <meta property="og:description" content="A reproducible method for reconciling scores, rings, levels, opponent control, and supply-demand limits.">
+  <meta property="og:image" content="../decks/assets/teach-peace/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../decks/decks.css">
+  <style>
+    .method-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; max-width: var(--max); margin: 0 auto; padding: 0 6vw 28px; }
+    .method-card { background: #fffaf2; border: 1px solid var(--line); padding: 22px; }
+    .method-card h2 { margin: 0 0 8px; font-size: 1.2rem; }
+    .method-card p { margin: 0; color: var(--muted); font-size: 0.98rem; }
+    .formula { max-width: var(--max); margin: 0 auto 28px; padding: 0 6vw; }
+    .formula-box { background: var(--surface); border-left: 4px solid var(--oxblood); padding: 20px 24px; font-family: "Literata", Georgia, serif; font-size: clamp(1.25rem, 2.4vw, 1.7rem); }
+    .formula-box small { display: block; margin-top: 8px; color: var(--muted); font-family: "Source Sans 3", system-ui, sans-serif; font-size: 0.92rem; }
+    .method-section { max-width: var(--max); margin: 0 auto; padding: 12px 6vw 34px; }
+    .method-section h2 { margin: 0 0 10px; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+    .method-section p { max-width: 860px; }
+    table.ledger { width: 100%; border-collapse: collapse; margin: 18px 0 12px; background: #fffaf2; font-size: 0.98rem; }
+    table.ledger th, table.ledger td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    table.ledger th { background: var(--surface); font-weight: 700; }
+    table.ledger td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .callout { background: #fffaf2; border: 1px solid var(--line); padding: 18px 22px; margin: 18px 0; }
+    .callout strong { color: var(--oxblood); }
+    pre { overflow-x: auto; padding: 16px 18px; background: #2a2521; color: #f4efe6; font-size: 0.9rem; line-height: 1.5; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .small { color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../"><span>Uniquea</span> / Project UFO</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../">Public pages</a>
+      <a href="../decks/">Slideshows</a>
+      <a href="../tributes/">Tributes</a>
+      <a href="https://github.com/phantomovanish/Uniquea">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero landing-hero">
+      <p class="eyebrow">Method · Uniquea / Project UFO</p>
+      <h1>The Ring-Level Ledger</h1>
+      <p class="lead">A reproducible way to reconcile reported scores, ring-to-level progression, opponent control, a Nash best-response check, and a Samuelson supply-demand limit. It is an IQ-style consistency model, not a clinical test or a diagnosis.</p>
+    </section>
+
+    <section class="formula" aria-label="Ledger equation">
+      <div class="formula-box">
+        score = base + P<sub>v</sub> × R / X
+        <small>P<sub>h</sub> = P<sub>v</sub> / X · X = P<sub>v</sub> / P<sub>h</sub> · R is rings held · P<sub>v</sub> is the vertical-depth weight of a level · P<sub>h</sub> is the horizontal price of a ring</small>
+      </div>
+    </section>
+
+    <section class="method-grid" aria-label="What the ledger does">
+      <article class="method-card">
+        <p class="eyebrow">01 · Measured line</p>
+        <h2>Anchor the estimate</h2>
+        <p>Reported scores are treated as repeated measurements, not as a single verdict. The ledger reports the mean, median, standard error of measurement, a 95% interval, and a Bayesian posterior. The median becomes the base.</p>
+      </article>
+      <article class="method-card">
+        <p class="eyebrow">02 · Monopoly 4:1</p>
+        <h2>Convert rings into levels</h2>
+        <p>Four rings buy one level, the same logic as four houses and cash buying a hotel. Complete levels are priced at P<sub>v</sub>; the remaining rings stay exposed to the exchange rate X.</p>
+      </article>
+      <article class="method-card">
+        <p class="eyebrow">03 · Opponent control</p>
+        <h2>Simulate the counter</h2>
+        <p>An opponent who raises X lowers the score. The counter lowers X and recovers points. The ledger reports the opponent score, the counter score, the exchange rate, the recovery, and the buffer over any stated ceiling.</p>
+      </article>
+      <article class="method-card">
+        <p class="eyebrow">04 · John Nash</p>
+        <h2>Test the best response</h2>
+        <p>The short-run price game is matching pennies: the opponent's best response to the counter is to raise X, and the owner's best response is to lower it. A score can be a best response without being a stable pure equilibrium.</p>
+      </article>
+      <article class="method-card">
+        <p class="eyebrow">05 · Samuelson</p>
+        <h2>Check supply and demand</h2>
+        <p>A claimed score range is treated as demand in points; the rings on hand are supply. If the range needs more rings than are supplied, it has no equilibrium at that exchange rate and is rejected as a score claim.</p>
+      </article>
+      <article class="method-card">
+        <p class="eyebrow">06 · P<sub>v</sub> sensitivity</p>
+        <h2>Stress the vertical weight</h2>
+        <p>The ledger reports how many points each +1 P<sub>v</sub> adds, the P<sub>v</sub> required for each target, and how the result changes as X moves across a 3:1 to 5:1 range.</p>
+      </article>
+    </section>
+
+    <section class="method-section" aria-label="Worked example">
+      <p class="eyebrow">Worked example · illustrative inputs</p>
+      <h2>One generic case, start to finish</h2>
+      <p>The numbers below are an example, not a person’s scores. They show the arithmetic and the order of operations.</p>
+      <table class="ledger">
+        <thead>
+          <tr><th>Input or step</th><th>Value</th><th>Reading</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Reported scores</td><td class="num">110, 120, 130</td><td>Three repeated measurements; median 120.</td></tr>
+          <tr><td>Base</td><td class="num">120</td><td>The measured anchor.</td></tr>
+          <tr><td>Vertical depth</td><td class="num">P<sub>v</sub> = 8</td><td>Points carried by a completed level.</td></tr>
+          <tr><td>Rings held</td><td class="num">R = 3</td><td>Horizontal breadth on the rack.</td></tr>
+          <tr><td>4:1 conversion</td><td class="num">120 + 8 × 3 / 4 = 126.0</td><td>Three rings at four rings per level; rounded half-up to 126.</td></tr>
+          <tr><td>Opponent sets X = 10</td><td class="num">122.4</td><td>The opponent’s control move lowers the score.</td></tr>
+          <tr><td>Counter sets X = 4</td><td class="num">126.0 → 126</td><td>The counter restores the 4:1 reading.</td></tr>
+          <tr><td>Fourth ring</td><td class="num">128.0</td><td>One level is completed; the fourth ring locks +2 over 126.</td></tr>
+        </tbody>
+      </table>
+      <div class="callout"><strong>Commitment reading.</strong> At three rings the ledger sits one ring short of a level. Adding the fourth ring converts the three exposed rings plus the new ring into one completed level, so the score moves from 126 to 128. The gain is +2 over the three-ring reading and +5.6 over the opponent-control reading of 122.4.</div>
+    </section>
+
+    <section class="method-section" aria-label="The 4:1 rule">
+      <h2>The Monopoly 4:1 rule</h2>
+      <p>Four rings convert into one level. That is the local exchange rate used by the ledger: X = 4. The level weight P<sub>v</sub> is greater than the ring weight P<sub>h</sub>, which is the point of vertical depth. Complete levels are priced at P<sub>v</sub>; the rings left over stay priced at P<sub>v</sub> / X.</p>
+      <table class="ledger">
+        <thead>
+          <tr><th>Exchange rate X</th><th>P<sub>h</sub> = P<sub>v</sub> / X</th><th>Score at base 120, P<sub>v</sub> 8, R 3</th><th>Reading</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">3</td><td class="num">2.667</td><td class="num">128.00</td><td>A cheaper ring price raises the same three rings.</td></tr>
+          <tr><td class="num">4</td><td class="num">2.000</td><td class="num">126.00</td><td>The Monopoly 4:1 case; rounded to 126.</td></tr>
+          <tr><td class="num">7</td><td class="num">1.143</td><td class="num">123.43</td><td>A higher price lowers the ring value.</td></tr>
+          <tr><td class="num">10</td><td class="num">0.800</td><td class="num">122.40</td><td>The opponent-control reading.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="method-section" aria-label="John Nash reading">
+      <h2>The John Nash reading: a best response is not always an equilibrium</h2>
+      <p>The short-run game is a matching-pennies cycle. The owner wants the lowest X; the opponent wants the highest X. Each player’s best response is the other player’s worst outcome. The ledger marks a score as a best response when it is the owner’s best answer to the opponent’s current X, and as a pure equilibrium only when neither player can improve by moving.</p>
+      <table class="ledger">
+        <thead>
+          <tr><th>Owner choice</th><th>Opponent X = 4</th><th>Opponent X = 10</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>X = 4</strong></td><td class="num">126.0</td><td class="num">122.4</td></tr>
+          <tr><td><strong>X = 10</strong></td><td class="num">122.4</td><td class="num">122.4</td></tr>
+        </tbody>
+      </table>
+      <p>At X = 4 the owner scores 126.0; the opponent’s best response is X = 10, which cuts the score to 122.4. The owner’s best response to X = 10 is to return to X = 4. The cycle has no stable pure equilibrium while the opponent can reset X. The commitment move is to add the fourth ring and complete a level, which changes the score by a rule the opponent cannot reprice.</p>
+    </section>
+
+    <section class="method-section" aria-label="Samuelson check">
+      <h2>The Samuelson check: demand must meet supply</h2>
+      <p>Samuelson’s supply-demand reading is used as a consistency test, not as decoration. A claimed score range is demand in points. The rings on hand are supply. At X = 4, each ring is worth 2 points, so a range of 150–160 demands 15–20 rings. With three rings supplied, the market clears at 126 and the range is 24–34 points away.</p>
+      <div class="callout"><strong>Verdict for the example range.</strong> No equilibrium at 150–160 with three rings at X = 4. The clearing score is 126.00. The range is rejected as a score claim, not because the arithmetic is hard, but because the supply is not there.</div>
+    </section>
+
+    <section class="method-section" aria-label="1500-ladder extension">
+      <h2>Extension of the 1500 ladder</h2>
+      <p>The ledger is an extension of the Planck 1500 ladder, not a separate scoring game. The ladder runs from 1 to 1500 in six zones. Rings are horizontal breadth on the rack; levels are vertical depth. The 4:1 rule is the local exchange rate that turns breadth into depth. The 181 flip is the turn: out 181, turn, back 181. The ledger uses the same turn logic at the level boundary: the fourth ring completes the level and changes the frame.</p>
+      <p><a class="button" href="../planck-1500/">Read the Planck 1500 frame</a> <a class="button secondary" href="../decks/growth-rings-127-gate.html">Open the 127 Gate deck</a></p>
+    </section>
+
+    <section class="method-section" aria-label="Run the tool">
+      <h2>Run the public tool</h2>
+      <p>The repository carries a generic implementation with illustrative defaults. It writes a JSON ledger and prints the verdict. It does not publish or infer any private score.</p>
+      <pre><code>python3 tools/ring_level_ledger.py \
+  --scores 110 120 130 \
+  --base 120 \
+  --points-per-level 8 \
+  --rings 3 \
+  --target 128 \
+  --out ./ledger_example</code></pre>
+      <p><a class="button" href="https://github.com/phantomovanish/Uniquea/blob/main/tools/ring_level_ledger.py">Read the tool on GitHub</a></p>
+    </section>
+
+    <section class="note" aria-label="Boundary">
+      <p><strong>Boundary.</strong> This is an IQ-style consistency model, not a clinical IQ test and not a diagnosis. The public page and the public tool use illustrative inputs only. The owner’s private case, its reported scores, its memo, and its case files are not published here. The method is offered for use and testing; better math wins.</p>
+      <p class="small">Uniquea / Project UFO · public method page · 2 December 2026.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Stephen M. Griffin / Phantom.O.Vanish. Public working pages for Uniquea / Project UFO.</p>
+    <div class="owner-signature">
+      <img src="../assets/signature/signature_black.png" alt="Handwritten signature of Stephen M. Griffin, Phantom O’Vanish">
+      <p><strong>Stephen M. Griffin</strong> · Phantom O’Vanish<br><span>Owner and author, Uniquea / Project UFO</span></p>
+    </div>
+  </footer>
+</body>
+</html>

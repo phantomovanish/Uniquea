@@ -42,6 +42,15 @@ The public works made in this collaboration:
 - **Tsirelson from plenum** — the quantum 2√2 cap re-derived, and what a plenum derivation must supply. [Open it](https://github.com/phantomovanish/Uniquea/tree/main/Tsirelson-From-Plenum)
 - **The ExCeLLenT link package** — the verified GitHub door, the Google copy, and the email-only contact code. [Open it](https://github.com/phantomovanish/Uniquea/tree/main/docs/link-package)
 
+## Ring-level ledger extension
+
+The ring-level ledger is an extension of the 1500 ladder. Rings are horizontal breadth on the rack; levels are vertical depth. The Monopoly 4:1 rule is the local exchange rate that turns four rings into one level. The 181 flip is the turn: out 181, turn, back 181. The ledger applies the same turn logic at the level boundary.
+
+The public method page carries the measured line, the 4:1 conversion, opponent control, the John Nash best-response check, the Samuelson supply-demand limit, and the P<sub>v</sub> sensitivity. The public tool uses generic, illustrative inputs. The owner’s private scores and memo are not published.
+
+- **Method page** — [The Ring-Level Ledger](https://github.com/phantomovanish/Uniquea/tree/main/docs/iq-ledger)
+- **Public tool** — [`tools/ring_level_ledger.py`](../../tools/ring_level_ledger.py)
+
 ## The index tool
 
 [`tools/planck_index.py`](../../tools/planck_index.py) lists the archive with sizes, modification dates, and optional SHA-256 hashes. It replaces the one-line `os.listdir` snippet that misreported directories, followed symlinks, and could stop on a permission error. Run it from the repository root:
