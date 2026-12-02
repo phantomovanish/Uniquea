@@ -39,7 +39,7 @@ The owner’s list: Cap Calloway, Sailor Jerry / Norman Collins, Don Ed Hardy, Z
 | Side Show Tattoo | 1062 Garnet Ave, Pacific Beach, San Diego, CA 92109 | Public shop listing and website. |
 | MB Tattoo / Mission Beach Tattoo | 3215 Mission Blvd, Mission Beach | Established 1997; public shop listings and website. |
 | Aces Tattoo | 5058 Newport Ave, Ocean Beach, San Diego, CA 92107 | Public shop directory and listings. |
-| Masters Tattoo | 924 Fifth Ave, San Diego, CA 92101 | Tahiti Felix’s Master Tattoo & Museum, established 1949 by Felix Lynch at 317 F Street; now at its seventh location; San Diego’s oldest tattoo parlor. |
+| Masters Tattoo | 924 Fifth Ave, San Diego, CA 92101 | Tahiti Felix’s Master Tattoo & Museum, established 1949 by Felix Lynch at 317 F Street; now at its seventh location; San Diego’s oldest operating tattoo parlor. |
 
 ## Las Vegas
 
