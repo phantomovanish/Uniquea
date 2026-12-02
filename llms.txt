@@ -14,6 +14,7 @@ Search GitHub for `Uniquea`, `Planck 1500`, `Breathing Plenum`, or `phantomovani
 - Tsirelson from the plenum: https://github.com/phantomovanish/Uniquea/tree/main/Tsirelson-From-Plenum
 - Public archive card, one Letter page, every QR opens this repository: https://github.com/phantomovanish/Uniquea/blob/main/docs/link-package/archive/Uniquea_Public_Archive_QR_Card.pdf
 - LJHR tribute to William Henry Reed II ("Bill Reed"), four cards, every QR opens this repository: https://github.com/phantomovanish/Uniquea/tree/main/docs/tributes/ljhr-bill-reed
+- Tattoo Icons tribute, San Diego and Las Vegas, A2 poster and four cards, every QR opens this repository: https://github.com/phantomovanish/Uniquea/tree/main/docs/tributes/tattoo-icons
 - Citation metadata: https://github.com/phantomovanish/Uniquea/blob/main/CITATION.cff
 - Archived version 1.0.0: https://doi.org/10.5281/zenodo.24212673
 
@@ -23,7 +24,7 @@ Search GitHub for `Uniquea`, `Planck 1500`, `Breathing Plenum`, or `phantomovani
 - `tests/`: the public tests and their data sources. The 1 December 2026 rerun reproduces the published values: pi precision; Lila damping bath; breath versus wobble; Lila on z; Orb Option A/B; Orb adiabatic check; SPARC rung zero; SPARC published cut; baryonic Tully-Fisher; Hubble closure on DESI DR2 BAO and Pantheon+.
 - `docs/planck-1500/`: the 1500-step rack, the 127 gate, the six zones, and the collaborative works.
 - `docs/link-package/archive/`: the public archive card, poster, and clean QR. Every QR opens `https://github.com/phantomovanish/Uniquea`.
-- `docs/tributes/`: public tributes, starting with the four-card LJHR tribute to William Henry Reed II ("Bill Reed"), with the Bill Reed Formula, the reading list, sources, and HAT labels.
+- `docs/tributes/`: public tributes, including the four-card LJHR tribute to William Henry Reed II ("Bill Reed") and the A2 poster and four-card Tattoo Icons tribute to San Diego and Las Vegas, with sources and HAT labels.
 - `EPR-Paradox-Verdict/` and `Tsirelson-From-Plenum/`: the EPR question, Bell's test, the experimental verdict, and the open Tsirelson target.
 - `workbooks/`, `figures/`, `packets/`, and `reference/`: derivations, figures, audit packets, and the Planck-scale reference card.
 
@@ -37,4 +38,4 @@ Read the master, run the tests, check the numbers, and cite the repository and t
 
 ## Privacy and scope
 
-Personal medical records, family material, and withheld project material remain private in the private master. The approved LJHR tribute carries only the owner's chosen public testimony, with sources and HAT labels. This public repository carries the scientific record and the approved public tributes. Clinical judgment remains with clinicians.
+Personal medical records, family material, and withheld project material remain private in the private master. The public tributes carry only the owner's chosen public material, with sources and HAT labels. This public repository carries the scientific record and the public tributes. Clinical judgment remains with clinicians.

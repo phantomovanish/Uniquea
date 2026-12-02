@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Rye&family=Oswald:wght@400;500;600;700&family=Special+Elite&display=swap');
+  @page { size: 420mm 594mm; margin: 0; }
+  :root {
+    --paper: #f2ead8;
+    --ink: #1c1713;
+    --red: #b23a2a;
+    --teal: #1f5f5b;
+    --gold: #c9963f;
+    --muted: #6d6154;
+    --line: #1c1713;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 420mm; height: 594mm; background: var(--paper); color: var(--ink); }
+  body { font-family: 'Oswald', 'DejaVu Sans', sans-serif; }
+  .poster {
+    position: relative;
+    width: 420mm;
+    height: 594mm;
+    padding: 16mm 18mm 14mm;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 12% 10%, rgba(201,150,63,.13), transparent 28%),
+      radial-gradient(circle at 88% 84%, rgba(178,58,42,.10), transparent 30%),
+      var(--paper);
+  }
+  .poster::before {
+    content: "";
+    position: absolute;
+    inset: 7mm;
+    border: 2.2mm solid var(--ink);
+    pointer-events: none;
+  }
+  .poster::after {
+    content: "";
+    position: absolute;
+    inset: 11mm;
+    border: 0.7mm solid var(--red);
+    pointer-events: none;
+  }
+  .corner {
+    position: absolute;
+    z-index: 2;
+    color: var(--red);
+    font-family: Georgia, serif;
+    font-size: 13mm;
+    line-height: 1;
+  }
+  .corner.tl { top: 7mm; left: 7mm; }
+  .corner.tr { top: 7mm; right: 7mm; }
+  .corner.bl { bottom: 7mm; left: 7mm; }
+  .corner.br { bottom: 7mm; right: 7mm; }
+
+  .content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 7mm;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  header { text-align: center; padding: 2mm 0 0; }
+  .kicker {
+    font-family: 'Special Elite', monospace;
+    font-size: 4.6mm;
+    letter-spacing: 1.4mm;
+    color: var(--teal);
+    text-transform: uppercase;
+    margin-bottom: 3mm;
+  }
+  h1 {
+    margin: 0;
+    font-family: 'Rye', Georgia, serif;
+    font-weight: 400;
+    font-size: 30mm;
+    line-height: 0.88;
+    letter-spacing: 0.6mm;
+    color: var(--red);
+    text-shadow: 1.4mm 1.4mm 0 var(--ink);
+  }
+  .subtitle {
+    margin: 4mm auto 0;
+    max-width: 270mm;
+    font-family: 'Special Elite', monospace;
+    font-size: 5.2mm;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+  .byline {
+    margin-top: 3.5mm;
+    font-size: 4.2mm;
+    font-weight: 600;
+    letter-spacing: 0.8mm;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .banner {
+    display: flex;
+    align-items: center;
+    gap: 4mm;
+    padding: 2.4mm 5mm;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'Rye', Georgia, serif;
+    font-size: 7.2mm;
+    letter-spacing: 0.8mm;
+    text-transform: uppercase;
+  }
+  .banner.red { background: var(--red); }
+  .banner.teal { background: var(--teal); }
+  .banner::before, .banner::after {
+    content: "✦";
+    font-family: Georgia, serif;
+    font-size: 6mm;
+    color: var(--gold);
+  }
+
+  .icons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3.2mm 6mm;
+    padding: 0 2mm;
+  }
+  .icon {
+    border-bottom: 0.4mm solid rgba(28,23,19,.35);
+    padding: 1.8mm 0 2.2mm;
+  }
+  .icon-name {
+    font-size: 6.6mm;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: 0.1mm;
+  }
+  .icon-name .slash { color: var(--red); font-weight: 500; }
+  .icon-tag {
+    margin-top: 0.8mm;
+    font-family: 'Special Elite', monospace;
+    font-size: 3.35mm;
+    line-height: 1.2;
+    color: var(--muted);
+  }
+
+  .shops {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.6mm 7mm;
+    padding: 0 2mm;
+  }
+  .shop {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 1mm 4mm;
+    padding: 1.8mm 0 2.2mm;
+    border-bottom: 0.4mm solid rgba(28,23,19,.3);
+  }
+  .shop-name {
+    font-size: 5.8mm;
+    font-weight: 700;
+    line-height: 1.05;
+  }
+  .shop-place {
+    font-family: 'Special Elite', monospace;
+    font-size: 3.3mm;
+    color: var(--red);
+    text-align: right;
+    white-space: nowrap;
+  }
+  .shop-detail {
+    grid-column: 1 / -1;
+    font-family: 'Special Elite', monospace;
+    font-size: 3.35mm;
+    color: var(--muted);
+  }
+
+  .vegas {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 7mm;
+    align-items: stretch;
+    padding: 4mm 5mm;
+    background: var(--teal);
+    color: var(--paper);
+    border: 0.7mm solid var(--ink);
+  }
+  .vegas h2 {
+    margin: 0;
+    font-family: 'Rye', Georgia, serif;
+    font-weight: 400;
+    font-size: 10mm;
+    line-height: 1;
+    letter-spacing: 0.4mm;
+  }
+  .vegas .small {
+    margin-top: 2mm;
+    font-family: 'Special Elite', monospace;
+    font-size: 3.6mm;
+    line-height: 1.25;
+    color: #f6efdf;
+  }
+  .vegas-names {
+    display: grid;
+    gap: 1.5mm;
+    align-content: center;
+    padding-left: 6mm;
+    border-left: 0.5mm solid rgba(246,239,223,.6);
+  }
+  .vegas-name {
+    font-size: 6mm;
+    font-weight: 600;
+    line-height: 1.05;
+  }
+  .vegas-name span {
+    display: block;
+    font-family: 'Special Elite', monospace;
+    font-size: 3.2mm;
+    font-weight: 400;
+    color: #e9dcc4;
+  }
+
+  .masters {
+    display: grid;
+    grid-template-columns: 1fr 58mm;
+    gap: 8mm;
+    align-items: center;
+    padding: 5mm 6mm;
+    background: var(--red);
+    color: var(--paper);
+    border: 0.7mm solid var(--ink);
+  }
+  .masters h2 {
+    margin: 0;
+    font-family: 'Rye', Georgia, serif;
+    font-weight: 400;
+    font-size: 16mm;
+    line-height: 0.95;
+    letter-spacing: 0.3mm;
+    text-shadow: 0.8mm 0.8mm 0 var(--ink);
+  }
+  .masters .address {
+    margin-top: 2.5mm;
+    font-size: 6mm;
+    font-weight: 600;
+    letter-spacing: 0.4mm;
+  }
+  .masters .note {
+    margin-top: 1.8mm;
+    font-family: 'Special Elite', monospace;
+    font-size: 3.7mm;
+    line-height: 1.25;
+    color: #f6efdf;
+  }
+  .qrbox {
+    justify-self: end;
+    display: grid;
+    gap: 1.5mm;
+    justify-items: center;
+    padding: 2.5mm;
+    background: #fff;
+    color: var(--ink);
+  }
+  .qrbox img { display: block; width: 45mm; height: 45mm; }
+  .qrbox .qrsmall {
+    font-family: 'Special Elite', monospace;
+    font-size: 2.8mm;
+    line-height: 1.15;
+    text-align: center;
+  }
+
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3.5mm;
+    padding: 0 2mm;
+  }
+  .timeline .t {
+    border-top: 1.2mm solid var(--red);
+    padding-top: 2mm;
+  }
+  .timeline .year {
+    font-family: 'Rye', Georgia, serif;
+    font-size: 5.2mm;
+    line-height: 1;
+    color: var(--red);
+  }
+  .timeline .what {
+    margin-top: 1.2mm;
+    font-family: 'Special Elite', monospace;
+    font-size: 2.9mm;
+    line-height: 1.2;
+    color: var(--muted);
+  }
+
+  footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8mm;
+    align-items: end;
+    border-top: 0.5mm solid rgba(28,23,19,.4);
+    padding-top: 3mm;
+  }
+  footer .fine {
+    font-family: 'Special Elite', monospace;
+    font-size: 3mm;
+    line-height: 1.3;
+    color: var(--muted);
+  }
+  footer .repo {
+    font-size: 3.6mm;
+    font-weight: 600;
+    letter-spacing: 0.3mm;
+    color: var(--red);
+    text-align: right;
+  }
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="corner tl">★</div>
+  <div class="corner tr">★</div>
+  <div class="corner bl">★</div>
+  <div class="corner br">★</div>
+
+  <div class="content">
+    <header>
+      <div class="kicker">San Diego · Las Vegas · The Old School</div>
+      <h1>TATTOO<br>ICONS</h1>
+      <div class="subtitle">A tribute to the hands that kept the needles steady — the artists, the shops, and the people who kept the old school alive.</div>
+      <div class="byline">Stephen M. Griffin · Phantom O’Vanish · Project UFO Uniquea</div>
+    </header>
+
+    <section>
+      <div class="banner">The Icons</div>
+      <div class="icons">
+        <div class="icon"><div class="icon-name">Cap Calloway</div><div class="icon-tag">Tattoo icon · owner’s account</div></div>
+        <div class="icon"><div class="icon-name">Sailor Jerry <span class="slash">/</span> Norman Collins</div><div class="icon-tag">Honolulu · 1911–1973</div></div>
+        <div class="icon"><div class="icon-name">Don Ed Hardy</div><div class="icon-tag">San Diego · b. 1945</div></div>
+        <div class="icon"><div class="icon-name">Zeke Owen</div><div class="icon-tag">Seattle · Sailor Jerry’s friend</div></div>
+        <div class="icon"><div class="icon-name">Tiger Jimmy</div><div class="icon-tag">Tiger Jimmy Tattoo · 519 Broadway · 92101</div></div>
+        <div class="icon"><div class="icon-name">Lefty Al Miller</div><div class="icon-tag">Master Tattoo · Hawaiian tattooer</div></div>
+        <div class="icon"><div class="icon-name">Dave Gibson</div><div class="icon-tag">Bert Grimm’s · Lucky’s · San Diego</div></div>
+        <div class="icon"><div class="icon-name">Dirk Vermin</div><div class="icon-tag">Pussykat Tattoo · Bad Ink</div></div>
+        <div class="icon"><div class="icon-name">Rob Rucus</div><div class="icon-tag">Pussykat Tattoo · Bad Ink</div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="banner teal">The Shops</div>
+      <div class="shops">
+        <div class="shop"><div class="shop-name">Pussykat Tattoo Parlor</div><div class="shop-place">Las Vegas</div><div class="shop-detail">4972 S Maryland Pkwy · est. 1999</div></div>
+        <div class="shop"><div class="shop-name">Side Show Tattoo</div><div class="shop-place">Pacific Beach</div><div class="shop-detail">1062 Garnet Ave · 92109</div></div>
+        <div class="shop"><div class="shop-name">MB Tattoo <span class="slash">/</span> Mission Beach Tattoo</div><div class="shop-place">Mission Beach</div><div class="shop-detail">3215 Mission Blvd · est. 1997</div></div>
+        <div class="shop"><div class="shop-name">Aces Tattoo</div><div class="shop-place">Ocean Beach</div><div class="shop-detail">5058 Newport Ave · 92107</div></div>
+        <div class="shop"><div class="shop-name">Masters Tattoo</div><div class="shop-place">Downtown · 92101</div><div class="shop-detail">924 Fifth Ave · est. 1949 · the best are last</div></div>
+      </div>
+    </section>
+
+    <section class="vegas">
+      <div>
+        <h2>LAS VEGAS</h2>
+        <div class="small">Pussykat Tattoo Parlor — a Vegas institution since 1999. Dirk Vermin, Rob Rucus, L.J. Walle, and the ever lovely Miss Carol of Las Vegas.</div>
+      </div>
+      <div class="vegas-names">
+        <div class="vegas-name">Dirk Vermin<span>Owner · Pussykat · Bad Ink</span></div>
+        <div class="vegas-name">Rob Rucus<span>Pussykat · Bad Ink</span></div>
+        <div class="vegas-name">L.J. Walle<span>Las Vegas · owner’s account</span></div>
+        <div class="vegas-name">Miss Carol<span>The ever lovely Miss Carol of Las Vegas</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="banner red">The Best Are Last</div>
+      <div class="masters">
+        <div>
+          <h2>MASTERS<br>TATTOO</h2>
+          <div class="address">924 Fifth Ave · San Diego 92101 · Est. 1949</div>
+          <div class="note">Tahiti Felix’s Master Tattoo &amp; Museum — San Diego’s oldest tattoo parlor. The old school is not a style. It is a way of keeping your hand steady.</div>
+        </div>
+        <div class="qrbox">
+          <img src="Uniquea_Public_Archive_QR_clean.png" alt="QR to the public Uniquea repository">
+          <div class="qrsmall">Scan to open the public Uniquea repository</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="banner">A Lineage in Ink</div>
+      <div class="timeline">
+        <div class="t"><div class="year">1949</div><div class="what">Master Tattoo opens at 317 F Street.</div></div>
+        <div class="t"><div class="year">Mid-century</div><div class="what">Lefty Al Miller joins Felix at Master Tattoo.</div></div>
+        <div class="t"><div class="year">1970s</div><div class="what">Ed Hardy studies with Zeke Owen and Doc Webb.</div></div>
+        <div class="t"><div class="year">1980s</div><div class="what">Dave Gibson works Bert Grimm’s on the Pike.</div></div>
+        <div class="t"><div class="year">1997</div><div class="what">MB Tattoo opens in Mission Beach.</div></div>
+        <div class="t"><div class="year">1999</div><div class="what">Pussykat Tattoo opens in Las Vegas.</div></div>
+        <div class="t"><div class="year">2013</div><div class="what">Bad Ink brings Dirk and Rob to television.</div></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="fine">Names as given by Stephen M. Griffin / Phantom O’Vanish. Verified facts and owner’s account are labeled in the accompanying README. This is an independent tribute, not an official publication of any artist or shop. No medical advice.</div>
+      <div class="repo">github.com/phantomovanish/Uniquea</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
